@@ -1,0 +1,33 @@
+{
+  "CVE-2025-47273": [
+    "https://github.com/pypa/setuptools/blob/6ead555c5fb29bc57fe6105b1bffc163f56fd558/setuptools/package_index.py#L810C1-L825C88",
+    "https://github.com/pypa/setuptools/commit/250a6d17978f9f6ac3ac887091f2d32886fbbb0b",
+    "https://github.com/pypa/setuptools/issues/4946",
+    "https://github.com/pypa/setuptools/security/advisories/GHSA-5rjg-fvgr-3xxf",
+    "https://lists.debian.org/debian-lts-announce/2025/05/msg00035.html",
+    "https://github.com/pypa/setuptools/issues/4946"
+  ],
+  "CVE-2025-3600": [
+    "https://www.telerik.com/products/aspnet-ajax/documentation/knowledge-base/kb-security-unsafe-reflection-cve-2025-3600"
+  ],
+  "CVE-2022-46908": [
+    "https://news.ycombinator.com/item?id=33948588",
+    "https://security.gentoo.org/glsa/202311-03",
+    "https://security.netapp.com/advisory/ntap-20230203-0005/",
+    "https://sqlite.org/forum/forumpost/07beac8056151b2f",
+    "https://sqlite.org/src/info/cefc032473ac5ad2",
+    "https://news.ycombinator.com/item?id=33948588",
+    "https://security.gentoo.org/glsa/202311-03",
+    "https://security.netapp.com/advisory/ntap-20230203-0005/",
+    "https://sqlite.org/forum/forumpost/07beac8056151b2f",
+    "https://sqlite.org/src/info/cefc032473ac5ad2"
+  ],
+  "CVE-2025-32415": [
+    "https://gitlab.gnome.org/GNOME/libxml2/-/issues/890",
+    "https://gitlab.gnome.org/GNOME/libxml2/-/issues/890"
+  ],
+  "CVE-2025-32414": [
+    "https://gitlab.gnome.org/GNOME/libxml2/-/issues/889",
+    "https://gitlab.gnome.org/GNOME/libxml2/-/issues/889"
+  ]
+}

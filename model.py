@@ -25,7 +25,7 @@ CONFIG = {
     'DEVICE': torch.device('cuda' if torch.cuda.is_available() else 'cpu'),
 
     # Paths and models
-    'DATA_PATH': Path('Data_Files/May/all_features_02_06.csv'),
+    'DATA_PATH': Path('Data_Files/all_features_02_06.csv'),
     'SBERT_MODEL': 'all-mpnet-base-v2',
     'LONGFORMER_MODEL': 'allenai/longformer-base-4096',
     'MICROSOFT_MODEL': 'microsoft/mpnet-base',
@@ -47,10 +47,10 @@ CONFIG = {
     },
 
     'USE_FEATURES': {
-        'text': False,
+        'text': True,
         'description': True,
-        'cvss_score': False,
-        'cvss_categorical': False,
+        'cvss_score': True,
+        'cvss_categorical': True,
     },
 
     # Training toggles
