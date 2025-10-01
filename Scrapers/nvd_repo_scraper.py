@@ -3,19 +3,19 @@ import json
 
 all_cves = '../Data_Files/all_features_02_06.csv'
 
-# Source files for CVEs for 
+# Source files for CVEs for 2013, 2014, 2017, 2018, 2019, 2020
 source_files = {
-    "2013": '/Users/Anastasia/Sec4AI4Sec/CVE2013/nvdcve-2.0-2013.json',
-    "2014": '/Users/Anastasia/Sec4AI4Sec/CVE2014/nvdcve-2.0-2014.json',
-    "2017": '/Users/Anastasia/Sec4AI4Sec/CVE2017/nvdcve-2.0-2017.json',
-    "2018": '/Users/Anastasia/Sec4AI4Sec/CVE2018/nvdcve-2.0-2018.json',
-    "2019": '/Users/Anastasia/Sec4AI4Sec/CVE2019/nvdcve-2.0-2019.json',
-    "2020": '/Users/Anastasia/Sec4AI4Sec/CVE2022/nvdcve-2.0-2022.json',
-    "2021": '/Users/Anastasia/Sec4AI4Sec/CVE2021/nvdcve-2.0-2021.json',
-    "2022": '/Users/Anastasia/Sec4AI4Sec/CVE2022/nvdcve-2.0-2022.json',
-    "2023": '/Users/Anastasia/Sec4AI4Sec/CVE2023/nvdcve-2.0-2023.json',
-    "2024": '/Users/Anastasia/Sec4AI4Sec/CVE2024/nvdcve-2.0-2024.json',
-    "2025": '/Users/Anastasia/Sec4AI4Sec/CVE2025/nvdcve-2.0-2025.json',
+    "2013": '../Data_Files/CVE2013/nvdcve-2.0-2013.json',
+    "2014": '../Data_Files/CVE2014/nvdcve-2.0-2014.json',
+    "2017": '../Data_Files/CVE2017/nvdcve-2.0-2017.json',
+    "2018": '../Data_Files/CVE2018/nvdcve-2.0-2018.json',
+    "2019": '../Data_Files/CVE2019/nvdcve-2.0-2019.json',
+    "2020": '../Data_Files/CVE2020/nvdcve-2.0-2020.json',
+    "2021": '../Data_Files/CVE2021/nvdcve-2.0-2021.json',
+    "2022": '../Data_Files/CVE2022/nvdcve-2.0-2022.json',
+    "2023": '../Data_Files/CVE2023/nvdcve-2.0-2023.json',
+    "2024": '../Data_Files/CVE2024/nvdcve-2.0-2024.json',
+    "2025": '../Data_Files/CVE2025/nvdcve-2.0-2025.json',
 }
 
 # Read CVE codes
