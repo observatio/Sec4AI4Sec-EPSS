@@ -266,6 +266,9 @@
     "CVE-2025-28169": [
         "https://gist.github.com/rainymode/bfd976ecbe0d0b776fd930375156c19c"
     ],
+    "CVE-2021-47663": [
+        "NA"
+    ],
     "CVE-2025-3776": [
         "NA"
     ],
@@ -399,6 +402,9 @@
     "CVE-2025-46241": [
         "NA"
     ],
+    "CVE-2018-1285": [
+        "NA"
+    ],
     "CVE-2025-3616": [
         "NA"
     ],
@@ -461,6 +467,9 @@
         "https://github.com/02Tn/vul/issues/2"
     ],
     "CVE-2025-3404": [
+        "NA"
+    ],
+    "CVE-2021-4455": [
         "NA"
     ],
     "CVE-2025-1093": [
@@ -1354,6 +1363,9 @@
     "CVE-2024-13776": [
         "NA"
     ],
+    "CVE-2021-47667": [
+        "NA"
+    ],
     "CVE-2025-2933": [
         "NA"
     ],
@@ -2044,6 +2056,9 @@
     ],
     "CVE-2025-24513": [
         "https://github.com/kubernetes/kubernetes/issues/131005"
+    ],
+    "CVE-2020-1472": [
+        "NA"
     ],
     "CVE-2025-2319": [
         "NA"
@@ -3554,6 +3569,12 @@
     "CVE-2023-46271": [
         "NA"
     ],
+    "CVE-2020-35546": [
+        "NA"
+    ],
+    "CVE-2020-10095": [
+        "NA"
+    ],
     "CVE-2024-13789": [
         "NA"
     ],
@@ -3697,6 +3718,9 @@
         "NA"
     ],
     "CVE-2024-13677": [
+        "NA"
+    ],
+    "CVE-2021-46686": [
         "NA"
     ],
     "CVE-2025-1389": [
@@ -4296,6 +4320,9 @@
     "CVE-2024-57520": [
         "https://gist.github.com/hyp164D1/ae76ab25acfbe263b2ed7b24b6e5c621"
     ],
+    "CVE-2020-36084": [
+        "NA"
+    ],
     "CVE-2023-5878": [
         "NA"
     ],
@@ -4711,6 +4738,9 @@
     "CVE-2024-34732": [
         "NA"
     ],
+    "CVE-2018-9373": [
+        "NA"
+    ],
     "CVE-2024-57548": [
         "https://gist.github.com/h4ckr4v3n/afbb87b5a05f283dbee705709c2769eb",
         "https://github.com/h4ckr4v3n/cmsimple5.16_research/blob/main/CMSimple%205.16%20Broken%20Access%20Control%20to%20log.php.md"
@@ -4889,6 +4919,9 @@
         "NA"
     ],
     "CVE-2024-56404": [
+        "NA"
+    ],
+    "CVE-2019-15690": [
         "NA"
     ],
     "CVE-2025-24359": [
@@ -5157,6 +5190,9 @@
         "NA"
     ],
     "CVE-2024-10936": [
+        "NA"
+    ],
+    "CVE-2013-4786": [
         "NA"
     ],
     "CVE-2025-24337": [
@@ -5883,6 +5919,9 @@
     "CVE-2024-55517": [
         "NA"
     ],
+    "CVE-2018-4301": [
+        "NA"
+    ],
     "CVE-2022-45185": [
         "https://github.com/Orange-Cyberdefense/CVE-repository/",
         "https://github.com/Orange-Cyberdefense/CVE-repository/blob/master/PoCs/poc_SuiteCRM.py",
@@ -6313,6 +6352,9 @@
         "https://github.com/dgtlmoon/changedetection.io/security/advisories/GHSA-j5vv-6wjg-cfr8",
         "https://github.com/dgtlmoon/changedetection.io/security/advisories/GHSA-j5vv-6wjg-cfr8"
     ],
+    "CVE-2020-9236": [
+        "NA"
+    ],
     "CVE-2024-53850": [
         "https://github.com/pluginsGLPI/addressing/commit/b334187a99206abbd7d0bc84f720b0a6e69e92f0",
         "https://github.com/pluginsGLPI/addressing/security/advisories/GHSA-fw42-79gw-7qr9"
@@ -6336,6 +6378,9 @@
         "NA"
     ],
     "CVE-2024-12272": [
+        "NA"
+    ],
+    "CVE-2019-2483": [
         "NA"
     ],
     "CVE-2024-12746": [
@@ -6485,7 +6530,16 @@
     "CVE-2024-10244": [
         "NA"
     ],
+    "CVE-2021-26102": [
+        "NA"
+    ],
+    "CVE-2021-32589": [
+        "NA"
+    ],
     "CVE-2024-12626": [
+        "NA"
+    ],
+    "CVE-2020-15934": [
         "NA"
     ],
     "CVE-2023-4617": [
@@ -7129,6 +7183,9 @@
     "CVE-2024-54920": [
         "https://github.com/m14r41/Writeups/blob/main/CVE/Kashipara/E-learning%20Management%20System%20project/SQL%20Injection%20-%20Signup%20teacher.pdf"
     ],
+    "CVE-2020-28398": [
+        "NA"
+    ],
     "CVE-2024-47484": [
         "NA"
     ],
@@ -7306,6 +7363,9 @@
         "https://github.com/apache/hive",
         "https://github.com/apache/hive/commit/60027bb9c91a93affcfebd9068f064bc1f2a74c9"
     ],
+    "CVE-2018-9402": [
+        "NA"
+    ],
     "CVE-2024-53703": [
         "NA"
     ],
@@ -7431,6 +7491,9 @@
         "https://github.com/actuator/cve/blob/main/Victure/CVE-2024-53938.txt",
         "https://github.com/actuator/cve/blob/main/Victure/Victure_RX1800_Security_Report.pdf"
     ],
+    "CVE-2018-9413": [
+        "NA"
+    ],
     "CVE-2024-52544": [
         "https://github.com/sfewer-r7/LorexExploit"
     ],
@@ -7442,6 +7505,12 @@
         "https://github.com/MobSF/Mobile-Security-Framework-MobSF/security/advisories/GHSA-5jc6-h9w7-jm3p"
     ],
     "CVE-2024-45106": [
+        "NA"
+    ],
+    "CVE-2018-9430": [
+        "NA"
+    ],
+    "CVE-2018-9418": [
         "NA"
     ],
     "CVE-2024-53900": [
@@ -7475,6 +7544,9 @@
         "NA"
     ],
     "CVE-2024-49415": [
+        "NA"
+    ],
+    "CVE-2018-9380": [
         "NA"
     ],
     "CVE-2024-39890": [
@@ -7628,7 +7700,40 @@
     "CVE-2024-52739": [
         "https://github.com/faqiadegege/IoTVuln/blob/main/DI_8400_msp_info_htm_rce/detail.md"
     ],
+    "CVE-2018-9479": [
+        "NA"
+    ],
+    "CVE-2018-9478": [
+        "NA"
+    ],
+    "CVE-2018-9474": [
+        "NA"
+    ],
+    "CVE-2018-9472": [
+        "NA"
+    ],
+    "CVE-2018-9471": [
+        "NA"
+    ],
+    "CVE-2018-9470": [
+        "NA"
+    ],
+    "CVE-2018-9469": [
+        "NA"
+    ],
     "CVE-2024-44308": [
+        "NA"
+    ],
+    "CVE-2018-9466": [
+        "NA"
+    ],
+    "CVE-2018-9428": [
+        "NA"
+    ],
+    "CVE-2018-9411": [
+        "NA"
+    ],
+    "CVE-2018-9341": [
         "NA"
     ],
     "CVE-2024-10094": [
@@ -7746,6 +7851,12 @@
         "https://github.com/cobbler/cobbler/commit/32c5cada013dc8daa7320a8eda9932c2814742b0",
         "https://github.com/cobbler/cobbler/commit/e19717623c10b29e7466ed4ab23515a94beb2dda",
         "https://github.com/cobbler/cobbler/security/advisories/GHSA-m26c-fcgh-cp6h"
+    ],
+    "CVE-2020-27124": [
+        "NA"
+    ],
+    "CVE-2020-26071": [
+        "NA"
     ],
     "CVE-2024-3370": [
         "NA"
@@ -7958,6 +8069,12 @@
     ],
     "CVE-2022-1884": [
         "NA"
+    ],
+    "CVE-2021-3902": [
+        "https://github.com/dompdf/dompdf/commit/f56bc8e40be6c0ae0825e6c7396f4db80620b799"
+    ],
+    "CVE-2021-3838": [
+        "https://github.com/dompdf/dompdf/commit/99aeec1efec9213e87098d42eb09439e7ee0bb6a"
     ],
     "CVE-2024-8979": [
         "NA"
@@ -8656,6 +8773,13 @@
     "CVE-2025-24071": [
         "NA"
     ],
+    "CVE-2014-0401": [
+        "NA"
+    ],
+    "CVE-2021-25742": [
+        "https://github.com/kubernetes/ingress-nginx/issues/7837",
+        "https://github.com/kubernetes/ingress-nginx/issues/7837"
+    ],
     "CVE-2024-6670": [
         "NA"
     ],
@@ -8666,6 +8790,9 @@
         "https://github.com/absholi7ly/POC-CVE-2025-24813/blob/main/README.md"
     ],
     "CVE-2024-23942": [
+        "NA"
+    ],
+    "CVE-2018-13379": [
         "NA"
     ],
     "CVE-2022-40684": [
@@ -8701,6 +8828,9 @@
         "https://github.com/openbsd/ports/commit/584d2c49addce9ca0ae67882cc16969104d7f82d"
     ],
     "CVE-2023-20198": [
+        "NA"
+    ],
+    "CVE-2018-0171": [
         "NA"
     ],
     "CVE-2025-0725": [
@@ -8861,6 +8991,9 @@
     "CVE-2024-50623": [
         "NA"
     ],
+    "CVE-2020-0238": [
+        "NA"
+    ],
     "CVE-2024-52782": [
         "NA"
     ],
@@ -8949,6 +9082,12 @@
         "NA"
     ],
     "CVE-2023-27532": [
+        "NA"
+    ],
+    "CVE-2020-27786": [
+        "NA"
+    ],
+    "CVE-2020-2778": [
         "NA"
     ],
     "CVE-2025-24364": [
@@ -9089,6 +9228,9 @@
     "CVE-2024-48964": [
         "https://github.com/snyk/snyk-gradle-plugin/commit/2f5ee7579f00660282dd161a0b79690f4a9c865d"
     ],
+    "CVE-2021-29952": [
+        "NA"
+    ],
     "CVE-2022-22785": [
         "NA"
     ],
@@ -9100,6 +9242,15 @@
         "https://github.com/jgraph/drawio/commit/c63f3a04450f30798df47f9badbc74eb8a69fbdf"
     ],
     "CVE-2022-1110": [
+        "NA"
+    ],
+    "CVE-2021-42852": [
+        "NA"
+    ],
+    "CVE-2021-42850": [
+        "NA"
+    ],
+    "CVE-2021-3969": [
         "NA"
     ],
     "CVE-2022-27801": [
@@ -9165,6 +9316,18 @@
     "CVE-2022-0883": [
         "NA"
     ],
+    "CVE-2021-42704": [
+        "NA"
+    ],
+    "CVE-2021-42702": [
+        "NA"
+    ],
+    "CVE-2021-42700": [
+        "NA"
+    ],
+    "CVE-2021-3956": [
+        "NA"
+    ],
     "CVE-2022-28233": [
         "NA"
     ],
@@ -9208,6 +9371,9 @@
         "https://github.com/erudika/para/commit/9d844f31333475a0394dd14b901ea50674b281f8",
         "https://github.com/erudika/para/commit/9d844f31333475a0394dd14b901ea50674b281f8"
     ],
+    "CVE-2021-27548": [
+        "NA"
+    ],
     "CVE-2022-23068": [
         "https://github.com/ToolJet/ToolJet/commit/431dc961cdfe4d26343d1c1c951ced778fbddb58",
         "https://github.com/ToolJet/ToolJet/commit/431dc961cdfe4d26343d1c1c951ced778fbddb58"
@@ -9235,6 +9401,12 @@
         "NA"
     ],
     "CVE-2022-27787": [
+        "NA"
+    ],
+    "CVE-2014-3394": [
+        "NA"
+    ],
+    "CVE-2021-30560": [
         "NA"
     ],
     "CVE-2022-28183": [
@@ -9294,6 +9466,16 @@
         "https://github.com/ccxvii/mujs/issues/162",
         "https://github.com/ccxvii/mujs/issues/162"
     ],
+    "CVE-2019-11413": [
+        "https://github.com/ccxvii/mujs/commit/00d4606c3baf813b7b1c176823b2729bf51002a2",
+        "https://github.com/ccxvii/mujs/commit/00d4606c3baf813b7b1c176823b2729bf51002a2"
+    ],
+    "CVE-2019-25061": [
+        "https://github.com/bvsatyaram/random_password_generator/blob/2855e8d7d8803dbb580ddd6cf13846394eb4530e/lib/random_password_generator.rb#L23",
+        "https://github.com/bvsatyaram/random_password_generator/pull/1",
+        "https://github.com/bvsatyaram/random_password_generator/blob/2855e8d7d8803dbb580ddd6cf13846394eb4530e/lib/random_password_generator.rb#L23",
+        "https://github.com/bvsatyaram/random_password_generator/pull/1"
+    ],
     "CVE-2022-24393": [
         "NA"
     ],
@@ -9320,6 +9502,12 @@
     ],
     "CVE-2025-32434": [
         "https://github.com/pytorch/pytorch/security/advisories/GHSA-53q9-r3pm-6pq6"
+    ],
+    "CVE-2017-9841": [
+        "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5",
+        "https://github.com/sebastianbergmann/phpunit/pull/1956",
+        "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5",
+        "https://github.com/sebastianbergmann/phpunit/pull/1956"
     ],
     "CVE-2023-1389": [
         "NA"
@@ -9438,6 +9626,9 @@
         "https://github.com/remix-run/react-router/commit/c84302972a152d851cf5dd859ff332b354b70111",
         "https://github.com/remix-run/react-router/security/advisories/GHSA-f46r-rw29-r322"
     ],
+    "CVE-2019-19781": [
+        "NA"
+    ],
     "CVE-2025-3971": [
         "https://github.com/skyrainoh/CVE/issues/1"
     ],
@@ -9458,6 +9649,18 @@
     "CVE-2024-27808": [
         "NA"
     ],
+    "CVE-2021-42287": [
+        "NA"
+    ],
+    "CVE-2021-42278": [
+        "NA"
+    ],
+    "CVE-2021-42282": [
+        "NA"
+    ],
+    "CVE-2021-42291": [
+        "NA"
+    ],
     "CVE-2024-32830": [
         "NA"
     ],
@@ -9471,9 +9674,18 @@
         "https://github.com/nilsteampassnet/teampass/commit/4780252fdb600ef2ec2758f17a37d738570cbe66",
         "https://github.com/nilsteampassnet/teampass/commit/4780252fdb600ef2ec2758f17a37d738570cbe66"
     ],
+    "CVE-2019-5420": [
+        "NA"
+    ],
     "CVE-2023-41425": [
         "https://gist.github.com/prodigiousMind/fc69a79629c4ba9ee88a7ad526043413",
         "https://gist.github.com/prodigiousMind/fc69a79629c4ba9ee88a7ad526043413"
+    ],
+    "CVE-2018-0114": [
+        "https://github.com/cisco/node-jose/blob/master/CHANGELOG.md",
+        "https://github.com/zi0Black/POC-CVE-2018-0114",
+        "https://github.com/cisco/node-jose/blob/master/CHANGELOG.md",
+        "https://github.com/zi0Black/POC-CVE-2018-0114"
     ],
     "CVE-2025-0927": [
         "NA"
@@ -9526,6 +9738,14 @@
     ],
     "CVE-2025-3243": [
         "https://github.com/BinBall/cve/blob/master/README.md"
+    ],
+    "CVE-2021-43857": [
+        "https://github.com/Gerapy/Gerapy/commit/49bcb19be5e0320e7e1535f34fe00f16a3cf3b28",
+        "https://github.com/Gerapy/Gerapy/issues/219",
+        "https://github.com/Gerapy/Gerapy/security/advisories/GHSA-9w7f-m4j4-j3xw",
+        "https://github.com/Gerapy/Gerapy/commit/49bcb19be5e0320e7e1535f34fe00f16a3cf3b28",
+        "https://github.com/Gerapy/Gerapy/issues/219",
+        "https://github.com/Gerapy/Gerapy/security/advisories/GHSA-9w7f-m4j4-j3xw"
     ],
     "CVE-2024-12905": [
         "https://github.com/mafintosh/tar-fs/commit/a1dd7e7c7f4b4a8bd2ab60f513baca573b44e2ed"
@@ -9703,6 +9923,9 @@
     "CVE-2025-1731": [
         "NA"
     ],
+    "CVE-2021-34371": [
+        "NA"
+    ],
     "CVE-2025-3847": [
         "NA"
     ],
@@ -9779,6 +10002,9 @@
         "NA"
     ],
     "CVE-2022-49264": [
+        "NA"
+    ],
+    "CVE-2021-4034": [
         "NA"
     ],
     "CVE-2025-24991": [
@@ -9877,6 +10103,9 @@
     "CVE-2025-21373": [
         "NA"
     ],
+    "CVE-2020-1299": [
+        "NA"
+    ],
     "CVE-2024-11477": [
         "NA"
     ],
@@ -9904,6 +10133,12 @@
     "CVE-2022-1040": [
         "NA"
     ],
+    "CVE-2020-29574": [
+        "NA"
+    ],
+    "CVE-2020-12271": [
+        "NA"
+    ],
     "CVE-2024-22039": [
         "NA"
     ],
@@ -9923,6 +10158,21 @@
         "NA"
     ],
     "CVE-2024-38856": [
+        "NA"
+    ],
+    "CVE-2021-22945": [
+        "NA"
+    ],
+    "CVE-2020-6925": [
+        "NA"
+    ],
+    "CVE-2020-6927": [
+        "NA"
+    ],
+    "CVE-2020-6926": [
+        "NA"
+    ],
+    "CVE-2020-17382": [
         "NA"
     ],
     "CVE-2024-6198": [
@@ -10005,6 +10255,9 @@
         "https://github.com/vllm-project/vllm/pull/6183",
         "https://github.com/vllm-project/vllm/security/advisories/GHSA-9f8f-2vmf-885j"
     ],
+    "CVE-2017-12617": [
+        "NA"
+    ],
     "CVE-2025-4079": [
         "NA"
     ],
@@ -10083,6 +10336,12 @@
     "CVE-2024-27956": [
         "NA"
     ],
+    "CVE-2021-43798": [
+        "https://github.com/grafana/grafana/commit/c798c0e958d15d9cc7f27c72113d572fa58545ce",
+        "https://github.com/grafana/grafana/security/advisories/GHSA-8pjx-jj86-j47p",
+        "https://github.com/grafana/grafana/commit/c798c0e958d15d9cc7f27c72113d572fa58545ce",
+        "https://github.com/grafana/grafana/security/advisories/GHSA-8pjx-jj86-j47p"
+    ],
     "CVE-2022-3552": [
         "https://github.com/boxbilling/boxbilling/commit/b6705995785eaa8653e876318c9b3d82060dc945",
         "https://github.com/boxbilling/boxbilling/commit/b6705995785eaa8653e876318c9b3d82060dc945"
@@ -10150,6 +10409,9 @@
     "CVE-2024-45440": [
         "NA"
     ],
+    "CVE-2021-25094": [
+        "NA"
+    ],
     "CVE-2022-42889": [
         "NA"
     ],
@@ -10175,6 +10437,9 @@
     "CVE-2024-12955": [
         "NA"
     ],
+    "CVE-2021-33216": [
+        "NA"
+    ],
     "CVE-2023-26602": [
         "NA"
     ],
@@ -10183,6 +10448,9 @@
     ],
     "CVE-2024-23733": [
         "https://github.com/ekcrsm/CVE-2024-23733/tree/main"
+    ],
+    "CVE-2018-1207": [
+        "NA"
     ],
     "CVE-2022-4407": [
         "https://github.com/thorsten/phpmyfaq/commit/1d73af34bf42764f9f9491c7ba5e9495d70e3ca5",
@@ -10203,6 +10471,9 @@
         "https://github.com/thorsten/phpMyFAQ/security/advisories/GHSA-m3r7-8gw7-qwvc",
         "https://github.com/thorsten/phpMyFAQ/security/advisories/GHSA-m3r7-8gw7-qwvc"
     ],
+    "CVE-2018-16606": [
+        "NA"
+    ],
     "CVE-2022-41358": [
         "https://github.com/thecasual/CVE-2022-41358",
         "https://github.com/thecasual/CVE-2022-41358"
@@ -10213,6 +10484,9 @@
         "https://gist.github.com/Nwqda/9e16852ab7827dc62b8e44d6180a6899"
     ],
     "CVE-2022-23409": [
+        "NA"
+    ],
+    "CVE-2020-5509": [
         "NA"
     ],
     "CVE-2024-0566": [
@@ -10282,6 +10556,9 @@
         "https://github.com/maxibelino/CVEs/tree/main/CVE-2024-48760",
         "https://github.com/muebel/gestioip-docker-compose"
     ],
+    "CVE-2019-19245": [
+        "NA"
+    ],
     "CVE-2024-11956": [
         "https://github.com/pimcore/customer-data-framework/releases/tag/v4.2.1",
         "https://github.com/pimcore/pimcore/security/advisories/GHSA-q53r-9hh9-w277",
@@ -10304,6 +10581,22 @@
     "CVE-2024-51774": [
         "NA"
     ],
+    "CVE-2019-13961": [
+        "https://github.com/flatCore/flatCore-CMS/compare/35fee64...de90af3",
+        "https://github.com/flatCore/flatCore-CMS/issues/39",
+        "https://github.com/flatCore/flatCore-CMS/compare/35fee64...de90af3",
+        "https://github.com/flatCore/flatCore-CMS/issues/39"
+    ],
+    "CVE-2020-18662": [
+        "NA"
+    ],
+    "CVE-2021-28976": [
+        "https://github.com/GetSimpleCMS/GetSimpleCMS/issues/1335",
+        "https://github.com/GetSimpleCMS/GetSimpleCMS/issues/1335"
+    ],
+    "CVE-2021-44567": [
+        "NA"
+    ],
     "CVE-2023-30258": [
         "https://github.com/MarkLee131/awesome-web-pocs/blob/main/CVE-2023-30258.md",
         "https://github.com/magnussolution/magnusbilling7/commit/ccff9f6370f530cc41ef7de2e31d7590a0fdb8c3",
@@ -10314,6 +10607,10 @@
     ],
     "CVE-2024-10758": [
         "https://github.com/EmilGallajov/zero-day/blob/main/content_management_system_sqli.md"
+    ],
+    "CVE-2018-1000638": [
+        "https://github.com/bg5sbk/MiniCMS/issues/20",
+        "https://github.com/bg5sbk/MiniCMS/issues/20"
     ],
     "CVE-2023-24657": [
         "https://github.com/phpipam/phpipam/issues/3738",
@@ -10331,6 +10628,12 @@
     "CVE-2024-20419": [
         "NA"
     ],
+    "CVE-2019-13024": [
+        "https://gist.github.com/mhaskar/c4255f6cf45b19b8a852c780f50576da",
+        "https://github.com/centreon/centreon/pull/7694",
+        "https://gist.github.com/mhaskar/c4255f6cf45b19b8a852c780f50576da",
+        "https://github.com/centreon/centreon/pull/7694"
+    ],
     "CVE-2023-44088": [
         "NA"
     ],
@@ -10345,6 +10648,10 @@
     ],
     "CVE-2024-48573": [
         "https://github.com/dos-m0nk3y/CVE/tree/main/CVE-2024-48573"
+    ],
+    "CVE-2019-10652": [
+        "https://github.com/flatCore/flatCore-CMS/issues/38",
+        "https://github.com/flatCore/flatCore-CMS/issues/38"
     ],
     "CVE-2024-33896": [
         "NA"
@@ -10386,6 +10693,13 @@
         "https://github.com/influxdata/influxdb/issues/24797"
     ],
     "CVE-2024-23922": [
+        "NA"
+    ],
+    "CVE-2019-15949": [
+        "https://github.com/jakgibb/nagiosxi-root-rce-exploit",
+        "https://github.com/jakgibb/nagiosxi-root-rce-exploit"
+    ],
+    "CVE-2020-7656": [
         "NA"
     ],
     "CVE-2024-56902": [
@@ -10755,6 +11069,9 @@
     "CVE-2023-44221": [
         "NA"
     ],
+    "CVE-2021-20035": [
+        "NA"
+    ],
     "CVE-2025-32820": [
         "NA"
     ],
@@ -10764,7 +11081,25 @@
     "CVE-2025-32819": [
         "NA"
     ],
+    "CVE-2019-3568": [
+        "NA"
+    ],
     "CVE-2024-7399": [
+        "NA"
+    ],
+    "CVE-2021-26855": [
+        "NA"
+    ],
+    "CVE-2021-26857": [
+        "NA"
+    ],
+    "CVE-2019-11510": [
+        "NA"
+    ],
+    "CVE-2021-26858": [
+        "NA"
+    ],
+    "CVE-2021-27065": [
         "NA"
     ],
     "CVE-2025-24206": [
@@ -10772,6 +11107,19 @@
     ],
     "CVE-2025-2492": [
         "NA"
+    ],
+    "CVE-2021-40449": [
+        "NA"
+    ],
+    "CVE-2017-11882": [
+        "https://github.com/0x09AL/CVE-2017-11882-metasploit",
+        "https://github.com/embedi/CVE-2017-11882",
+        "https://github.com/rxwx/CVE-2017-11882",
+        "https://github.com/unamer/CVE-2017-11882",
+        "https://github.com/0x09AL/CVE-2017-11882-metasploit",
+        "https://github.com/embedi/CVE-2017-11882",
+        "https://github.com/rxwx/CVE-2017-11882",
+        "https://github.com/unamer/CVE-2017-11882"
     ],
     "CVE-2025-20178": [
         "NA"
@@ -10844,6 +11192,9 @@
         "NA"
     ],
     "CVE-2025-0731": [
+        "NA"
+    ],
+    "CVE-2021-35587": [
         "NA"
     ],
     "CVE-2024-38813": [
@@ -10931,6 +11282,9 @@
     "CVE-2023-3519": [
         "NA"
     ],
+    "CVE-2018-8639": [
+        "NA"
+    ],
     "CVE-2023-20025": [
         "NA"
     ],
@@ -10951,6 +11305,15 @@
         "NA"
     ],
     "CVE-2024-24919": [
+        "NA"
+    ],
+    "CVE-2021-34523": [
+        "NA"
+    ],
+    "CVE-2021-31207": [
+        "NA"
+    ],
+    "CVE-2021-34473": [
         "NA"
     ],
     "CVE-2024-2973": [
@@ -10995,10 +11358,26 @@
     "CVE-2023-24932": [
         "NA"
     ],
+    "CVE-2018-9276": [
+        "NA"
+    ],
     "CVE-2024-29059": [
         "NA"
     ],
+    "CVE-2018-19410": [
+        "NA"
+    ],
     "CVE-2024-45195": [
+        "NA"
+    ],
+    "CVE-2018-17532": [
+        "https://github.com/sbaresearch/advisories/tree/public/2018/SBA-ADV-20180319-01_Teltonika_OS_Command_Injection",
+        "https://github.com/sbaresearch/advisories/tree/public/2018/SBA-ADV-20180319-01_Teltonika_OS_Command_Injection"
+    ],
+    "CVE-2018-10561": [
+        "NA"
+    ],
+    "CVE-2018-10562": [
         "NA"
     ],
     "CVE-2023-26801": [
@@ -11083,6 +11462,12 @@
     "CVE-2023-32369": [
         "NA"
     ],
+    "CVE-2021-30892": [
+        "NA"
+    ],
+    "CVE-2021-30970": [
+        "NA"
+    ],
     "CVE-2022-42821": [
         "NA"
     ],
@@ -11104,6 +11489,9 @@
     "CVE-2023-1968": [
         "NA"
     ],
+    "CVE-2020-2883": [
+        "NA"
+    ],
     "CVE-2024-55550": [
         "NA"
     ],
@@ -11121,6 +11509,9 @@
         "NA"
     ],
     "CVE-2024-29849": [
+        "NA"
+    ],
+    "CVE-2020-14979": [
         "NA"
     ],
     "CVE-2025-27591": [
@@ -11161,6 +11552,12 @@
         "NA"
     ],
     "CVE-2025-0123": [
+        "NA"
+    ],
+    "CVE-2017-5715": [
+        "NA"
+    ],
+    "CVE-2017-5753": [
         "NA"
     ],
     "CVE-2025-0120": [
@@ -11204,6 +11601,12 @@
         "NA"
     ],
     "CVE-2025-1073": [
+        "NA"
+    ],
+    "CVE-2018-3646": [
+        "NA"
+    ],
+    "CVE-2020-11971": [
         "NA"
     ],
     "CVE-2025-32242": [
@@ -11308,6 +11711,10 @@
         "https://github.com/ssh-mitm/ssh-mitm/issues/165",
         "https://github.com/warp-tech/russh/releases/tag/v0.40.2"
     ],
+    "CVE-2018-15473": [
+        "https://github.com/openbsd/src/commit/779974d35b4859c07bc3cb8a12c74b43b0a7d1e0",
+        "https://github.com/openbsd/src/commit/779974d35b4859c07bc3cb8a12c74b43b0a7d1e0"
+    ],
     "CVE-2023-4966": [
         "NA"
     ],
@@ -11345,6 +11752,13 @@
     "CVE-2025-27929": [
         "NA"
     ],
+    "CVE-2014-0160": [
+        "https://gist.github.com/chapmajs/10473815",
+        "https://gist.github.com/chapmajs/10473815"
+    ],
+    "CVE-2017-5754": [
+        "NA"
+    ],
     "CVE-2025-3155": [
         "https://gist.github.com/parrot409/e970b155358d45b298d7024edd9b17f2"
     ],
@@ -11378,15 +11792,27 @@
     "CVE-2025-32791": [
         "https://github.com/backstage/backstage/security/advisories/GHSA-f8j4-p5cr-p777"
     ],
+    "CVE-2020-13443": [
+        "NA"
+    ],
     "CVE-2025-21299": [
         "NA"
     ],
     "CVE-2024-57699": [
         "https://github.com/TurtleLiu/Vul_PoC/tree/main/CVE-2024-57699"
     ],
+    "CVE-2021-33813": [
+        "https://github.com/hunterhacker/jdom/pull/188",
+        "https://github.com/hunterhacker/jdom/releases",
+        "https://github.com/hunterhacker/jdom/pull/188",
+        "https://github.com/hunterhacker/jdom/releases"
+    ],
     "CVE-2025-28101": [
         "https://gist.github.com/coleak2021/cecfc757bc77038717c3e7b40e2d66ce",
         "https://github.com/DogukanUrker/flaskBlog/issues/130"
+    ],
+    "CVE-2021-47671": [
+        "NA"
     ],
     "CVE-2025-32422": [
         "NA"
@@ -11398,6 +11824,9 @@
         "NA"
     ],
     "CVE-2025-39464": [
+        "NA"
+    ],
+    "CVE-2021-30858": [
         "NA"
     ],
     "CVE-2025-24914": [
@@ -11449,6 +11878,9 @@
     "CVE-2025-33028": [
         "https://github.com/EnisAksu/Argonis/blob/main/CVEs/CVE-2025-33028%20%28WinZip%29/CVE-2025-33028.md",
         "https://github.com/EnisAksu/Argonis/commit/5e1ff4e5f4fdb3f32aab465f7b429e0b91299d1d"
+    ],
+    "CVE-2019-16168": [
+        "NA"
     ],
     "CVE-2025-3509": [
         "https://docs.github.com/en/enterprise-server@3.13/admin/release-notes#3.13.16",
@@ -11526,10 +11958,16 @@
     "CVE-2024-11299": [
         "NA"
     ],
+    "CVE-2017-0144": [
+        "NA"
+    ],
     "CVE-2025-1732": [
         "NA"
     ],
     "CVE-2025-46252": [
+        "NA"
+    ],
+    "CVE-2021-25646": [
         "NA"
     ],
     "CVE-2025-2761": [
@@ -11894,6 +12332,9 @@
         "https://github.com/ShenxiuSec/cve-proofs/blob/main/POC-20250429-01.md",
         "https://github.com/ShenxiuSec/cve-proofs/blob/main/POC-20250429-01.md"
     ],
+    "CVE-2017-7117": [
+        "NA"
+    ],
     "CVE-2025-22247": [
         "NA"
     ],
@@ -11975,6 +12416,9 @@
     "CVE-2025-4609": [
         "NA"
     ],
+    "CVE-2013-3900": [
+        "NA"
+    ],
     "CVE-2025-3710": [
         "NA"
     ],
@@ -11990,6 +12434,9 @@
     "CVE-2025-4448": [
         "https://github.com/jylsec/vuldb/blob/main/D-Link/dlink_dir619l/Buffer_overflow-formEasySetupWizard-curTime/README.md"
     ],
+    "CVE-2021-41773": [
+        "NA"
+    ],
     "CVE-2025-4452": [
         "https://github.com/jylsec/vuldb/blob/main/D-Link/dlink_dir619l/Buffer_overflow-formSetWizard2-curTime/README.md"
     ],
@@ -12001,6 +12448,9 @@
         "NA"
     ],
     "CVE-2025-45887": [
+        "NA"
+    ],
+    "CVE-2020-0601": [
         "NA"
     ],
     "CVE-2025-4556": [
@@ -12026,6 +12476,9 @@
         "NA"
     ],
     "CVE-2025-4561": [
+        "NA"
+    ],
+    "CVE-2017-13238": [
         "NA"
     ],
     "CVE-2024-8100": [
@@ -12364,6 +12817,9 @@
     "CVE-2025-48286": [
         "NA"
     ],
+    "CVE-2017-13156": [
+        "NA"
+    ],
     "CVE-2022-48434": [
         "NA"
     ],
@@ -12375,6 +12831,10 @@
     ],
     "CVE-2023-2137": [
         "NA"
+    ],
+    "CVE-2019-20893": [
+        "https://github.com/BlastsMods/JoinPartyRCE",
+        "https://github.com/BlastsMods/JoinPartyRCE"
     ],
     "CVE-2022-38023": [
         "NA"
@@ -12388,7 +12848,60 @@
     "CVE-2022-26931": [
         "NA"
     ],
+    "CVE-2021-26414": [
+        "NA"
+    ],
+    "CVE-2018-20817": [
+        "https://github.com/RektInator/cod-steamauth-rce",
+        "https://github.com/momo5502/cod-exploits/tree/master/steam-auth",
+        "https://github.com/RektInator/cod-steamauth-rce",
+        "https://github.com/momo5502/cod-exploits/tree/master/steam-auth"
+    ],
+    "CVE-2021-39630": [
+        "NA"
+    ],
+    "CVE-2021-39659": [
+        "NA"
+    ],
+    "CVE-2021-26412": [
+        "NA"
+    ],
+    "CVE-2021-26854": [
+        "NA"
+    ],
+    "CVE-2021-27078": [
+        "NA"
+    ],
+    "CVE-2021-45105": [
+        "NA"
+    ],
     "CVE-2023-23397": [
+        "NA"
+    ],
+    "CVE-2021-45046": [
+        "NA"
+    ],
+    "CVE-2021-44228": [
+        "https://github.com/cisagov/log4j-affected-db",
+        "https://github.com/cisagov/log4j-affected-db/blob/develop/SOFTWARE-LIST.md",
+        "https://github.com/nu11secur1ty/CVE-mitre/tree/main/CVE-2021-44228",
+        "https://github.com/cisagov/log4j-affected-db",
+        "https://github.com/cisagov/log4j-affected-db/blob/develop/SOFTWARE-LIST.md",
+        "https://github.com/nu11secur1ty/CVE-mitre/tree/main/CVE-2021-44228"
+    ],
+    "CVE-2021-21972": [
+        "NA"
+    ],
+    "CVE-2021-21974": [
+        "NA"
+    ],
+    "CVE-2020-0610": [
+        "NA"
+    ],
+    "CVE-2020-0609": [
+        "NA"
+    ],
+    "CVE-2019-18988": [
         "NA"
     ],
     "CVE-2024-30078": [
@@ -12403,13 +12916,43 @@
     "CVE-2022-1096": [
         "NA"
     ],
+    "CVE-2020-3992": [
+        "NA"
+    ],
+    "CVE-2019-5544": [
+        "NA"
+    ],
+    "CVE-2017-0199": [
+        "NA"
+    ],
     "CVE-2023-5129": [
         "NA"
     ],
     "CVE-2023-27217": [
         "NA"
     ],
+    "CVE-2020-5741": [
+        "NA"
+    ],
     "CVE-2023-41991": [
+        "NA"
+    ],
+    "CVE-2021-3156": [
+        "NA"
+    ],
+    "CVE-2020-14871": [
+        "NA"
+    ],
+    "CVE-2021-21300": [
+        "https://github.com/git/git/commit/684dd4c2b414bcf648505e74498a608f28de4592",
+        "https://github.com/git/git/security/advisories/GHSA-8prw-h3cq-mghm",
+        "https://github.com/git/git/commit/684dd4c2b414bcf648505e74498a608f28de4592",
+        "https://github.com/git/git/security/advisories/GHSA-8prw-h3cq-mghm"
+    ],
+    "CVE-2017-8620": [
+        "NA"
+    ],
+    "CVE-2014-4114": [
         "NA"
     ],
     "CVE-2024-32896": [
@@ -12421,11 +12964,26 @@
     "CVE-2022-43939": [
         "NA"
     ],
+    "CVE-2014-6271": [
+        "NA"
+    ],
+    "CVE-2019-0174": [
+        "NA"
+    ],
+    "CVE-2021-26897": [
+        "NA"
+    ],
+    "CVE-2020-6418": [
+        "NA"
+    ],
     "CVE-2024-3094": [
         "https://gist.github.com/thesamesam/223949d5a074ebc3dce9ee78baad9e27",
         "https://github.com/advisories/GHSA-rxwq-x6h5-x525",
         "https://github.com/amlweems/xzbot",
         "https://github.com/karcherm/xz-malware"
+    ],
+    "CVE-2021-41379": [
+        "NA"
     ],
     "CVE-2024-2550": [
         "NA"
@@ -12433,13 +12991,46 @@
     "CVE-2024-3393": [
         "NA"
     ],
+    "CVE-2018-17144": [
+        "https://github.com/JinBean/CVE-Extension",
+        "https://github.com/bitcoin/bitcoin/blob/v0.16.3/doc/release-notes.md",
+        "https://github.com/bitcoinknots/bitcoin/blob/v0.16.3.knots20180918/doc/release-notes.md",
+        "https://github.com/JinBean/CVE-Extension",
+        "https://github.com/bitcoin/bitcoin/blob/v0.16.3/doc/release-notes.md",
+        "https://github.com/bitcoinknots/bitcoin/blob/v0.16.3.knots20180918/doc/release-notes.md"
+    ],
     "CVE-2024-54772": [
         "https://github.com/deauther890/CVE-2024-54772"
+    ],
+    "CVE-2019-13000": [
+        "https://github.com/ACINQ/eclair/commits/master",
+        "https://github.com/ACINQ/eclair/releases",
+        "https://github.com/ACINQ/eclair/commits/master",
+        "https://github.com/ACINQ/eclair/releases"
+    ],
+    "CVE-2019-12999": [
+        "https://github.com/lightningnetwork/lnd/commits/master",
+        "https://github.com/lightningnetwork/lnd/releases/tag/v0.7.0-beta",
+        "https://github.com/lightningnetwork/lnd/commits/master",
+        "https://github.com/lightningnetwork/lnd/releases/tag/v0.7.0-beta"
+    ],
+    "CVE-2019-12998": [
+        "https://github.com/ElementsProject/lightning/commits/master",
+        "https://github.com/ElementsProject/lightning/commits/master"
     ],
     "CVE-2022-3786": [
         "NA"
     ],
     "CVE-2022-3602": [
+        "NA"
+    ],
+    "CVE-2014-8485": [
+        "NA"
+    ],
+    "CVE-2018-8475": [
+        "NA"
+    ],
+    "CVE-2018-0101": [
         "NA"
     ],
     "CVE-2022-29154": [
@@ -12481,11 +13072,18 @@
         "https://github.com/D2y6p/CVE/blob/main/asus/CVE-2023-39780/5/EN.md",
         "https://github.com/D2y6p/CVE/blob/main/asus/CVE-2023-39780/6/EN.md"
     ],
+    "CVE-2021-32030": [
+        "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md",
+        "https://github.com/atredispartners/advisories/blob/master/ATREDIS-2020-0010.md"
+    ],
     "CVE-2023-42456": [
         "https://github.com/memorysafety/sudo-rs/commit/bfdbda22968e3de43fa8246cab1681cfd5d5493d",
         "https://github.com/memorysafety/sudo-rs/security/advisories/GHSA-2r3c-m6v7-9354",
         "https://github.com/memorysafety/sudo-rs/commit/bfdbda22968e3de43fa8246cab1681cfd5d5493d",
         "https://github.com/memorysafety/sudo-rs/security/advisories/GHSA-2r3c-m6v7-9354"
+    ],
+    "CVE-2019-18634": [
+        "NA"
     ],
     "CVE-2025-24977": [
         "https://github.com/OpenCTI-Platform/opencti/security/advisories/GHSA-mf88-g2wq-p7qm"
@@ -12494,6 +13092,12 @@
         "NA"
     ],
     "CVE-2023-38146": [
+        "NA"
+    ],
+    "CVE-2021-40539": [
+        "NA"
+    ],
+    "CVE-2021-44077": [
         "NA"
     ],
     "CVE-2024-34329": [
@@ -12533,6 +13137,9 @@
         "https://github.com/RhinoSecurityLabs/CVEs"
     ],
     "CVE-2023-36047": [
+        "NA"
+    ],
+    "CVE-2019-19793": [
         "NA"
     ],
     "CVE-2024-38061": [
@@ -12610,6 +13217,12 @@
     "CVE-2023-4881": [
         "NA"
     ],
+    "CVE-2018-20657": [
+        "NA"
+    ],
+    "CVE-2020-14422": [
+        "NA"
+    ],
     "CVE-2024-22278": [
         "https://github.com/goharbor/harbor/security/advisories/GHSA-hw28-333w-qxp3"
     ],
@@ -12662,6 +13275,9 @@
         "https://github.com/apache/airflow/pull/40522",
         "https://github.com/apache/airflow/pull/40522"
     ],
+    "CVE-2021-40444": [
+        "NA"
+    ],
     "CVE-2025-1767": [
         "https://github.com/kubernetes/kubernetes/pull/130786"
     ],
@@ -12691,7 +13307,13 @@
     "CVE-2024-41990": [
         "NA"
     ],
+    "CVE-2018-0296": [
+        "NA"
+    ],
     "CVE-2024-38077": [
+        "NA"
+    ],
+    "CVE-2020-3580": [
         "NA"
     ],
     "CVE-2024-23334": [
@@ -12701,6 +13323,9 @@
         "https://github.com/aio-libs/aiohttp/commit/1c335944d6a8b1298baf179b7c0b3069f10c514b",
         "https://github.com/aio-libs/aiohttp/pull/8079",
         "https://github.com/aio-libs/aiohttp/security/advisories/GHSA-5h86-8mv2-jq9f"
+    ],
+    "CVE-2021-38759": [
+        "NA"
     ],
     "CVE-2022-20465": [
         "NA"
@@ -12769,6 +13394,9 @@
     "CVE-2023-38950": [
         "NA"
     ],
+    "CVE-2018-10620": [
+        "NA"
+    ],
     "CVE-2022-24310": [
         "NA"
     ],
@@ -12808,6 +13436,9 @@
     "CVE-2025-37778": [
         "NA"
     ],
+    "CVE-2019-0708": [
+        "NA"
+    ],
     "CVE-2023-6931": [
         "NA"
     ],
@@ -12815,6 +13446,9 @@
         "NA"
     ],
     "CVE-2024-3183": [
+        "NA"
+    ],
+    "CVE-2020-24815": [
         "NA"
     ],
     "CVE-2024-30090": [
@@ -12830,6 +13464,9 @@
         "NA"
     ],
     "CVE-2023-35358": [
+        "NA"
+    ],
+    "CVE-2019-0959": [
         "NA"
     ],
     "CVE-2023-28248": [
@@ -12874,10 +13511,19 @@
     "CVE-2023-38154": [
         "NA"
     ],
+    "CVE-2020-1378": [
+        "NA"
+    ],
     "CVE-2023-38141": [
         "NA"
     ],
+    "CVE-2020-1377": [
+        "NA"
+    ],
     "CVE-2022-37988": [
+        "NA"
+    ],
+    "CVE-2018-0898": [
         "NA"
     ],
     "CVE-2023-35633": [
@@ -12898,10 +13544,19 @@
     "CVE-2023-36803": [
         "NA"
     ],
+    "CVE-2018-0900": [
+        "NA"
+    ],
     "CVE-2024-43641": [
         "NA"
     ],
     "CVE-2022-38037": [
+        "NA"
+    ],
+    "CVE-2018-0899": [
+        "NA"
+    ],
+    "CVE-2019-0881": [
         "NA"
     ],
     "CVE-2024-26177": [
@@ -12971,6 +13626,15 @@
     "CVE-2023-6241": [
         "NA"
     ],
+    "CVE-2020-9859": [
+        "NA"
+    ],
+    "CVE-2018-4344": [
+        "NA"
+    ],
+    "CVE-2018-4413": [
+        "NA"
+    ],
     "CVE-2025-48708": [
         "NA"
     ],
@@ -13007,6 +13671,9 @@
     "CVE-2023-52591": [
         "NA"
     ],
+    "CVE-2021-30769": [
+        "NA"
+    ],
     "CVE-2024-7297": [
         "NA"
     ],
@@ -13021,6 +13688,9 @@
         "https://github.com/langflow-ai/langflow/issues/2908"
     ],
     "CVE-2025-22866": [
+        "NA"
+    ],
+    "CVE-2021-30871": [
         "NA"
     ],
     "CVE-2024-26020": [
@@ -13059,6 +13729,10 @@
     ],
     "CVE-2024-28882": [
         "NA"
+    ],
+    "CVE-2018-16790": [
+        "https://github.com/mongodb/mongo-c-driver/commit/0d9a4d98bfdf4acd2c0138d4aaeb4e2e0934bd84",
+        "https://github.com/mongodb/mongo-c-driver/commit/0d9a4d98bfdf4acd2c0138d4aaeb4e2e0934bd84"
     ],
     "CVE-2024-0147": [
         "NA"
@@ -13197,6 +13871,9 @@
     "CVE-2025-3360": [
         "NA"
     ],
+    "CVE-2017-14227": [
+        "NA"
+    ],
     "CVE-2025-31163": [
         "NA"
     ],
@@ -13208,6 +13885,20 @@
     ],
     "CVE-2024-37051": [
         "NA"
+    ],
+    "CVE-2019-5736": [
+        "https://github.com/Frichetten/CVE-2019-5736-PoC",
+        "https://github.com/docker/docker-ce/releases/tag/v18.09.2",
+        "https://github.com/opencontainers/runc/commit/0a8e4117e7f715d5fbeef398405813ce8e88558b",
+        "https://github.com/opencontainers/runc/commit/6635b4f0c6af3810594d2770f662f34ddc15b40d",
+        "https://github.com/q3k/cve-2019-5736-poc",
+        "https://github.com/rancher/runc-cve",
+        "https://github.com/Frichetten/CVE-2019-5736-PoC",
+        "https://github.com/docker/docker-ce/releases/tag/v18.09.2",
+        "https://github.com/opencontainers/runc/commit/0a8e4117e7f715d5fbeef398405813ce8e88558b",
+        "https://github.com/opencontainers/runc/commit/6635b4f0c6af3810594d2770f662f34ddc15b40d",
+        "https://github.com/q3k/cve-2019-5736-poc",
+        "https://github.com/rancher/runc-cve"
     ],
     "CVE-2024-5274": [
         "NA"
@@ -13255,7 +13946,16 @@
     "CVE-2025-46804": [
         "NA"
     ],
+    "CVE-2019-2725": [
+        "NA"
+    ],
+    "CVE-2019-1069": [
+        "NA"
+    ],
     "CVE-2023-34362": [
+        "NA"
+    ],
+    "CVE-2020-0787": [
         "NA"
     ],
     "CVE-2022-30190": [
@@ -13267,7 +13967,13 @@
     "CVE-2024-42057": [
         "NA"
     ],
+    "CVE-2021-44529": [
+        "NA"
+    ],
     "CVE-2022-24521": [
+        "NA"
+    ],
+    "CVE-2021-20023": [
         "NA"
     ],
     "CVE-2024-27198": [
@@ -13282,13 +13988,22 @@
     "CVE-2022-26500": [
         "NA"
     ],
+    "CVE-2021-22986": [
+        "NA"
+    ],
     "CVE-2025-31212": [
+        "NA"
+    ],
+    "CVE-2021-12345": [
         "NA"
     ],
     "CVE-2024-54529": [
         "NA"
     ],
     "CVE-2022-1680": [
+        "NA"
+    ],
+    "CVE-2019-5473": [
         "NA"
     ],
     "CVE-2025-46727": [
@@ -13480,6 +14195,9 @@
         "https://github.com/redis/redis/releases/tag/8.0.2",
         "https://github.com/redis/redis/security/advisories/GHSA-5453-q98w-cmvm"
     ],
+    "CVE-2017-15428": [
+        "NA"
+    ],
     "CVE-2024-44309": [
         "NA"
     ],
@@ -13493,6 +14211,13 @@
         "NA"
     ],
     "CVE-2024-54096": [
+        "NA"
+    ],
+    "CVE-2014-3566": [
+        "https://github.com/mpgn/poodle-PoC",
+        "https://github.com/mpgn/poodle-PoC"
+    ],
+    "CVE-2019-5825": [
         "NA"
     ],
     "CVE-2025-3861": [
@@ -13534,6 +14259,9 @@
     "CVE-2024-53961": [
         "NA"
     ],
+    "CVE-2014-2120": [
+        "NA"
+    ],
     "CVE-2023-40044": [
         "NA"
     ],
@@ -13554,6 +14282,9 @@
         "NA"
     ],
     "CVE-2022-38028": [
+        "NA"
+    ],
+    "CVE-2020-3259": [
         "NA"
     ],
     "CVE-2024-38814": [
@@ -13610,7 +14341,26 @@
     "CVE-2024-21894": [
         "NA"
     ],
+    "CVE-2021-30860": [
+        "NA"
+    ],
     "CVE-2024-45781": [
+        "NA"
+    ],
+    "CVE-2017-9884": [
+        "https://github.com/wlinzi/security_advisories/tree/master/CVE-2017-9884",
+        "https://github.com/wlinzi/security_advisories/tree/master/CVE-2017-9884"
+    ],
+    "CVE-2020-1938": [
+        "NA"
+    ],
+    "CVE-2020-35489": [
+        "NA"
+    ],
+    "CVE-2020-25223": [
+        "NA"
+    ],
+    "CVE-2020-25860": [
         "NA"
     ],
     "CVE-2025-27540": [
@@ -13620,6 +14370,12 @@
         "NA"
     ],
     "CVE-2025-27495": [
+        "NA"
+    ],
+    "CVE-2020-26159": [
+        "NA"
+    ],
+    "CVE-2013-4787": [
         "NA"
     ],
     "CVE-2024-54147": [
@@ -13632,6 +14388,9 @@
         "https://github.com/opencontainers/runc/commit/f0b652ea61ff6750a8fcc69865d45a7abf37accf",
         "https://github.com/opencontainers/runc/pull/4359",
         "https://github.com/opencontainers/runc/security/advisories/GHSA-jfvp-7x6p-h2pv"
+    ],
+    "CVE-2020-9922": [
+        "NA"
     ],
     "CVE-2024-23109": [
         "NA"
@@ -13701,6 +14460,9 @@
         "https://github.com/nasa/openmct/commit/abc93d0ec4b104dac1ea5f8a615d06e3ab78934a",
         "https://github.com/nasa/openmct/commit/abc93d0ec4b104dac1ea5f8a615d06e3ab78934a"
     ],
+    "CVE-2014-0327": [
+        "NA"
+    ],
     "CVE-2023-52235": [
         "NA"
     ],
@@ -13711,9 +14473,26 @@
         "https://github.com/yamcs/yamcs/compare/yamcs-5.8.6...yamcs-5.8.7",
         "https://github.com/yamcs/yamcs/compare/yamcs-5.8.6...yamcs-5.8.7"
     ],
+    "CVE-2019-9532": [
+        "NA"
+    ],
+    "CVE-2019-9534": [
+        "NA"
+    ],
     "CVE-2024-35060": [
         "https://github.com/advisories/GHSA-45q4-h8rr-hgx2",
         "https://github.com/advisories/GHSA-45q4-h8rr-hgx2"
+    ],
+    "CVE-2014-2941": [
+        "NA"
+    ],
+    "CVE-2018-1000046": [
+        "https://github.com/nasa/PyBlock/pull/5",
+        "https://github.com/nasa/PyBlock/pull/5"
+    ],
+    "CVE-2019-1010060": [
+        "https://github.com/astropy/astropy/pull/7274",
+        "https://github.com/astropy/astropy/pull/7274"
     ],
     "CVE-2023-45280": [
         "https://github.com/yamcs/yamcs/compare/yamcs-5.8.6...yamcs-5.8.7",
@@ -13728,13 +14507,25 @@
     "CVE-2023-49965": [
         "NA"
     ],
+    "CVE-2014-9196": [
+        "NA"
+    ],
+    "CVE-2013-0328": [
+        "NA"
+    ],
     "CVE-2023-45279": [
         "https://github.com/yamcs/yamcs/compare/yamcs-5.8.6...yamcs-5.8.7",
         "https://github.com/yamcs/yamcs/compare/yamcs-5.8.6...yamcs-5.8.7"
     ],
+    "CVE-2014-9194": [
+        "NA"
+    ],
     "CVE-2022-23053": [
         "https://github.com/nasa/openmct/commit/abc93d0ec4b104dac1ea5f8a615d06e3ab78934a",
         "https://github.com/nasa/openmct/commit/abc93d0ec4b104dac1ea5f8a615d06e3ab78934a"
+    ],
+    "CVE-2014-0326": [
+        "NA"
     ],
     "CVE-2024-35058": [
         "https://github.com/advisories/GHSA-4gxj-5mmr-7pxq",
@@ -13745,6 +14536,10 @@
         "https://github.com/nasa/openmct/pull/7094/commits/545a1770c523ecc3410dca884c6809d5ff0f9d52",
         "https://github.com/nasa/openmct/compare/v3.0.2...v3.1.0",
         "https://github.com/nasa/openmct/pull/7094/commits/545a1770c523ecc3410dca884c6809d5ff0f9d52"
+    ],
+    "CVE-2018-1000047": [
+        "https://github.com/nasa/Kodiak/issues/5",
+        "https://github.com/nasa/Kodiak/issues/5"
     ],
     "CVE-2023-45884": [
         "NA"
@@ -13759,13 +14554,37 @@
         "https://github.com/yamcs/yamcs/compare/yamcs-5.8.6...yamcs-5.8.7",
         "https://github.com/yamcs/yamcs/compare/yamcs-5.8.6...yamcs-5.8.7"
     ],
+    "CVE-2013-6035": [
+        "NA"
+    ],
+    "CVE-2014-2964": [
+        "NA"
+    ],
     "CVE-2022-23054": [
         "https://github.com/nasa/openmct/commit/abc93d0ec4b104dac1ea5f8a615d06e3ab78934a",
         "https://github.com/nasa/openmct/commit/abc93d0ec4b104dac1ea5f8a615d06e3ab78934a"
     ],
+    "CVE-2013-6034": [
+        "NA"
+    ],
+    "CVE-2014-2942": [
+        "NA"
+    ],
+    "CVE-2019-9531": [
+        "NA"
+    ],
+    "CVE-2019-15652": [
+        "NA"
+    ],
     "CVE-2024-35056": [
         "https://github.com/advisories/GHSA-gpgj-xrgw-8mx2",
         "https://github.com/advisories/GHSA-gpgj-xrgw-8mx2"
+    ],
+    "CVE-2014-7113": [
+        "NA"
+    ],
+    "CVE-2017-3221": [
+        "NA"
     ],
     "CVE-2023-46471": [
         "NA"
@@ -13776,8 +14595,17 @@
         "https://github.com/advisories/GHSA-jqff-8g2v-642h",
         "https://github.com/advisories/GHSA-qv6x-53jj-vw59"
     ],
+    "CVE-2019-9533": [
+        "NA"
+    ],
+    "CVE-2018-3847": [
+        "NA"
+    ],
     "CVE-2024-54130": [
         "https://github.com/nasa-jpl/ION-DTN/security/advisories/GHSA-7pj7-hfwv-q3v6"
+    ],
+    "CVE-2018-3849": [
+        "NA"
     ],
     "CVE-2024-35059": [
         "https://github.com/advisories/GHSA-jqff-8g2v-642h",
@@ -13796,8 +14624,25 @@
     "CVE-2023-47311": [
         "NA"
     ],
+    "CVE-2019-9529": [
+        "NA"
+    ],
     "CVE-2023-46470": [
         "NA"
+    ],
+    "CVE-2018-3846": [
+        "NA"
+    ],
+    "CVE-2018-3848": [
+        "NA"
+    ],
+    "CVE-2018-1000045": [
+        "https://github.com/nasa/SingleDop/pull/19",
+        "https://github.com/nasa/SingleDop/pull/19"
+    ],
+    "CVE-2018-1000048": [
+        "https://github.com/nasa/RtRetrievalFramework/issues/1",
+        "https://github.com/nasa/RtRetrievalFramework/issues/1"
     ],
     "CVE-2024-8925": [
         "https://github.com/php/php-src/security/advisories/GHSA-9pqp-7h25-4f32"
@@ -13811,6 +14656,9 @@
     "CVE-2024-8929": [
         "https://github.com/php/php-src/security/advisories/GHSA-h35g-vwh6-m678"
     ],
+    "CVE-2017-8083": [
+        "NA"
+    ],
     "CVE-2023-38408": [
         "https://github.com/openbsd/src/commit/7bc29a9d5cd697290aa056e94ecee6253d3425f8",
         "https://github.com/openbsd/src/commit/f03a4faa55c4ce0818324701dadbf91988d7351d",
@@ -13822,6 +14670,9 @@
     "CVE-2022-2274": [
         "https://github.com/openssl/openssl/issues/18625",
         "https://github.com/openssl/openssl/issues/18625"
+    ],
+    "CVE-2019-6111": [
+        "NA"
     ],
     "CVE-2025-27745": [
         "NA"
@@ -13840,6 +14691,13 @@
     ],
     "CVE-2022-29614": [
         "NA"
+    ],
+    "CVE-2021-20288": [
+        "NA"
+    ],
+    "CVE-2013-2094": [
+        "https://github.com/torvalds/linux/commit/8176cced706b5e5d15887584150764894e94e02f",
+        "https://github.com/torvalds/linux/commit/8176cced706b5e5d15887584150764894e94e02f"
     ],
     "CVE-2023-36811": [
         "https://github.com/borgbackup/borg/blob/1.2.5-cvedocs/docs/changes.rst#pre-125-archives-spoofing-vulnerability-cve-2023-36811",
@@ -13874,6 +14732,9 @@
         "https://github.com/OsamaTaher/Java-springboot-codebase/commit/c835c6f7799eacada4c0fc77e0816f250af01ad2",
         "https://github.com/OsamaTaher/Java-springboot-codebase/security/advisories/GHSA-q6mm-cm37-w637",
         "https://github.com/OsamaTaher/Java-springboot-codebase/security/advisories/GHSA-q6mm-cm37-w637"
+    ],
+    "CVE-2020-11060": [
+        "NA"
     ],
     "CVE-2023-4708": [
         "NA"
@@ -14069,6 +14930,9 @@
         "https://github.com/Icinga/icingaweb2/commit/a06d915467ca943a4b406eb9587764b8ec34cafb",
         "https://github.com/Icinga/icingaweb2/security/advisories/GHSA-v9mv-h52f-7g63"
     ],
+    "CVE-2019-1937": [
+        "NA"
+    ],
     "CVE-2023-37269": [
         "https://github.com/wintercms/storm/commit/186d85d8fea2cae43afc807d39f68553c24e56be",
         "https://github.com/wintercms/winter/commit/fa50b4c7489b67ea80072f8ac9fe5294fce1df1c",
@@ -14144,6 +15008,9 @@
         "https://github.com/PrestaShop/PrestaShop/blob/6c05518b807d014ee8edb811041e3de232520c28/classes/Tools.php#L1247",
         "https://github.com/PrestaShop/PrestaShop/blob/6c05518b807d014ee8edb811041e3de232520c28/classes/Tools.php#L1247"
     ],
+    "CVE-2020-11560": [
+        "NA"
+    ],
     "CVE-2023-34834": [
         "NA"
     ],
@@ -14164,6 +15031,9 @@
         "https://github.com/sudovivek/My-CVE/blob/main/CVE-2023-33580_exploit.md"
     ],
     "CVE-2023-23956": [
+        "NA"
+    ],
+    "CVE-2020-11027": [
         "NA"
     ],
     "CVE-2023-0297": [
@@ -14196,6 +15066,9 @@
         "https://github.com/sni/Thruk/commit/cf03f67621b7bb20e2c768bc62b30e976206aa17",
         "https://github.com/sni/Thruk/security/advisories/GHSA-vhqc-649h-994h"
     ],
+    "CVE-2021-24499": [
+        "NA"
+    ],
     "CVE-2023-30868": [
         "NA"
     ],
@@ -14208,6 +15081,12 @@
     ],
     "CVE-2023-2068": [
         "NA"
+    ],
+    "CVE-2018-8065": [
+        "https://github.com/EgeBalci/Sync_Breeze_Enterprise_10_6_24_-DOS",
+        "https://github.com/rapid7/metasploit-framework/pull/9701",
+        "https://github.com/EgeBalci/Sync_Breeze_Enterprise_10_6_24_-DOS",
+        "https://github.com/rapid7/metasploit-framework/pull/9701"
     ],
     "CVE-2023-0455": [
         "https://github.com/unilogies/bumsys/commit/a5beff7868ab63bf4ec752a1102f8da033c66b28",
@@ -14235,6 +15114,9 @@
         "https://github.com/paragbagul111/CVE-2023-30145"
     ],
     "CVE-2023-31747": [
+        "NA"
+    ],
+    "CVE-2020-6627": [
         "NA"
     ],
     "CVE-2023-33829": [
@@ -14468,6 +15350,9 @@
         "https://github.com/langroid/langroid/security/advisories/GHSA-jqq5-wc57-f8hj",
         "https://github.com/langroid/langroid/security/advisories/GHSA-jqq5-wc57-f8hj"
     ],
+    "CVE-2021-38314": [
+        "NA"
+    ],
     "CVE-2025-48200": [
         "NA"
     ],
@@ -14484,6 +15369,10 @@
     "CVE-2023-0669": [
         "https://github.com/rapid7/metasploit-framework/pull/17607",
         "https://github.com/rapid7/metasploit-framework/pull/17607"
+    ],
+    "CVE-2021-27101": [
+        "https://github.com/accellion/CVEs/blob/main/CVE-2021-27101.txt",
+        "https://github.com/accellion/CVEs/blob/main/CVE-2021-27101.txt"
     ],
     "CVE-2025-5165": [
         "https://github.com/assimp/assimp/issues/6128",
@@ -14541,10 +15430,16 @@
     "CVE-2025-45472": [
         "https://gist.github.com/zolaer9527/9a703e9dc575bf1889b275caf7121578"
     ],
+    "CVE-2017-5705": [
+        "NA"
+    ],
     "CVE-2025-36572": [
         "NA"
     ],
     "CVE-2024-41196": [
+        "NA"
+    ],
+    "CVE-2019-1367": [
         "NA"
     ],
     "CVE-2025-29957": [
@@ -14673,6 +15568,9 @@
     "CVE-2025-27998": [
         "https://gist.github.com/sornram9254/e8d10efcf246cc50ff3d4f837b261616"
     ],
+    "CVE-2021-35249": [
+        "NA"
+    ],
     "CVE-2022-28191": [
         "NA"
     ],
@@ -14753,6 +15651,9 @@
         "NA"
     ],
     "CVE-2022-1463": [
+        "NA"
+    ],
+    "CVE-2021-39670": [
         "NA"
     ],
     "CVE-2022-29174": [
@@ -14890,6 +15791,15 @@
         "https://github.com/vim/vim/commit/60ae0e71490c97f2871a6344aca61cacf220f813",
         "https://github.com/vim/vim/commit/60ae0e71490c97f2871a6344aca61cacf220f813"
     ],
+    "CVE-2021-38872": [
+        "NA"
+    ],
+    "CVE-2021-29726": [
+        "NA"
+    ],
+    "CVE-2020-4994": [
+        "NA"
+    ],
     "CVE-2022-30073": [
         "https://github.com/APTX-4879/CVE",
         "https://github.com/APTX-4879/CVE/blob/main/CVE-2022-30073.pdf",
@@ -14916,6 +15826,9 @@
         "NA"
     ],
     "CVE-2022-22484": [
+        "NA"
+    ],
+    "CVE-2020-4957": [
         "NA"
     ],
     "CVE-2022-30110": [
@@ -15010,10 +15923,19 @@
         "https://github.com/jgraph/drawio/commit/cf5c78aa0f3127fb10053db55b39f3017a0654ae",
         "https://github.com/jgraph/drawio/commit/cf5c78aa0f3127fb10053db55b39f3017a0654ae"
     ],
+    "CVE-2021-42644": [
+        "NA"
+    ],
+    "CVE-2021-42943": [
+        "NA"
+    ],
     "CVE-2022-22665": [
         "NA"
     ],
     "CVE-2022-22589": [
+        "NA"
+    ],
+    "CVE-2013-10001": [
         "NA"
     ],
     "CVE-2022-1723": [
@@ -15022,6 +15944,57 @@
     ],
     "CVE-2022-26650": [
         "NA"
+    ],
+    "CVE-2021-30184": [
+        "NA"
+    ],
+    "CVE-2021-29650": [
+        "NA"
+    ],
+    "CVE-2021-3133": [
+        "NA"
+    ],
+    "CVE-2021-30485": [
+        "NA"
+    ],
+    "CVE-2021-31229": [
+        "NA"
+    ],
+    "CVE-2021-29629": [
+        "NA"
+    ],
+    "CVE-2021-29628": [
+        "NA"
+    ],
+    "CVE-2021-28038": [
+        "NA"
+    ],
+    "CVE-2021-26931": [
+        "NA"
+    ],
+    "CVE-2021-30465": [
+        "https://github.com/opencontainers/runc/commit/0ca91f44f1664da834bc61115a849b56d22f595f",
+        "https://github.com/opencontainers/runc/releases",
+        "https://github.com/opencontainers/runc/security/advisories/GHSA-c3xm-pvg7-gh7r",
+        "https://github.com/opencontainers/runc/commit/0ca91f44f1664da834bc61115a849b56d22f595f",
+        "https://github.com/opencontainers/runc/releases",
+        "https://github.com/opencontainers/runc/security/advisories/GHSA-c3xm-pvg7-gh7r"
+    ],
+    "CVE-2021-28089": [
+        "NA"
+    ],
+    "CVE-2021-28090": [
+        "NA"
+    ],
+    "CVE-2021-33318": [
+        "https://github.com/jchristn/IpMatcher",
+        "https://github.com/jchristn/IpMatcher/commit/81d77c2f33aa912dbd032b34b9e184fc6e041d89",
+        "https://github.com/jchristn/WatsonWebserver",
+        "https://github.com/kaoudis/advisories/blob/main/0-2021.md",
+        "https://github.com/jchristn/IpMatcher",
+        "https://github.com/jchristn/IpMatcher/commit/81d77c2f33aa912dbd032b34b9e184fc6e041d89",
+        "https://github.com/jchristn/WatsonWebserver",
+        "https://github.com/kaoudis/advisories/blob/main/0-2021.md"
     ],
     "CVE-2022-23670": [
         "NA"
@@ -15081,6 +16054,24 @@
     "CVE-2022-1679": [
         "NA"
     ],
+    "CVE-2021-33025": [
+        "NA"
+    ],
+    "CVE-2021-33021": [
+        "NA"
+    ],
+    "CVE-2021-33001": [
+        "NA"
+    ],
+    "CVE-2021-27446": [
+        "NA"
+    ],
+    "CVE-2021-27444": [
+        "NA"
+    ],
+    "CVE-2021-27442": [
+        "NA"
+    ],
     "CVE-2022-20758": [
         "NA"
     ],
@@ -15090,6 +16081,26 @@
     "CVE-2022-1731": [
         "NA"
     ],
+    "CVE-2020-7061": [
+        "NA"
+    ],
+    "CVE-2021-32921": [
+        "NA"
+    ],
+    "CVE-2019-8331": [
+        "https://github.com/twbs/bootstrap/pull/28236",
+        "https://github.com/twbs/bootstrap/releases/tag/v3.4.1",
+        "https://github.com/twbs/bootstrap/releases/tag/v4.3.1",
+        "https://github.com/twbs/bootstrap/pull/28236",
+        "https://github.com/twbs/bootstrap/releases/tag/v3.4.1",
+        "https://github.com/twbs/bootstrap/releases/tag/v4.3.1"
+    ],
+    "CVE-2020-7067": [
+        "NA"
+    ],
+    "CVE-2021-3564": [
+        "NA"
+    ],
     "CVE-2022-29329": [
         "https://github.com/EPhaha/IOT_vuln/tree/main/d-link/dap-1330/2",
         "https://github.com/EPhaha/IOT_vuln/tree/main/d-link/dap-1330/2"
@@ -15097,6 +16108,9 @@
     "CVE-2022-29328": [
         "https://github.com/EPhaha/IOT_vuln/tree/main/d-link/dap-1330/1",
         "https://github.com/EPhaha/IOT_vuln/tree/main/d-link/dap-1330/1"
+    ],
+    "CVE-2021-39700": [
+        "NA"
     ],
     "CVE-2022-1209": [
         "https://github.com/H4de5-7/vulnerabilities/blob/main/Ultimate%20Member%20%3C%3D%202.3.1%20-%20Open%20Redirect.md",
@@ -15113,6 +16127,15 @@
         "NA"
     ],
     "CVE-2022-25169": [
+        "NA"
+    ],
+    "CVE-2021-23267": [
+        "NA"
+    ],
+    "CVE-2021-23266": [
+        "NA"
+    ],
+    "CVE-2021-23265": [
         "NA"
     ],
     "CVE-2022-29399": [
@@ -15213,6 +16236,9 @@
     "CVE-2022-0573": [
         "NA"
     ],
+    "CVE-2021-25119": [
+        "NA"
+    ],
     "CVE-2022-20115": [
         "NA"
     ],
@@ -15274,6 +16300,9 @@
         "https://github.com/u-boot/u-boot/commit/5d14ee4e53a81055d34ba280cb8fd90330f22a96",
         "https://securitylab.github.com/research/uboot-rce-nfs-vulnerability/"
     ],
+    "CVE-2019-14196": [
+        "NA"
+    ],
     "CVE-2022-30763": [
         "https://github.com/janet-lang/janet/compare/v1.21.1...v1.22.0",
         "https://github.com/janet-lang/janet/releases/tag/v1.22.0",
@@ -15311,6 +16340,25 @@
     "CVE-2022-28930": [
         "NA"
     ],
+    "CVE-2017-4965": [
+        "NA"
+    ],
+    "CVE-2017-4966": [
+        "NA"
+    ],
+    "CVE-2019-11287": [
+        "https://github.com/DrunkenShells/Disclosures/tree/master/CVE-2019-11287-DoS%20via%20Heap%20Overflow-RabbitMQ%20Web%20Management%20Plugin",
+        "https://github.com/DrunkenShells/Disclosures/tree/master/CVE-2019-11287-DoS%20via%20Heap%20Overflow-RabbitMQ%20Web%20Management%20Plugin"
+    ],
+    "CVE-2017-4967": [
+        "NA"
+    ],
+    "CVE-2021-36740": [
+        "https://github.com/varnishcache/varnish-cache/commit/82b0a629f60136e76112c6f2c6372cce77b683be",
+        "https://github.com/varnishcache/varnish-cache/commit/9be22198e258d0e7a5c41f4291792214a29405cf",
+        "https://github.com/varnishcache/varnish-cache/commit/82b0a629f60136e76112c6f2c6372cce77b683be",
+        "https://github.com/varnishcache/varnish-cache/commit/9be22198e258d0e7a5c41f4291792214a29405cf"
+    ],
     "CVE-2022-1379": [
         "https://github.com/plantuml/plantuml/commit/93e5964e5f35914f3f7b89de620c596795550083",
         "https://github.com/plantuml/plantuml/commit/93e5964e5f35914f3f7b89de620c596795550083"
@@ -15327,6 +16375,78 @@
         "https://github.com/OpenClinica/OpenClinica/pull/3490/commits/b152cc63019230c9973965a98e4386ea5322c18f",
         "https://github.com/OpenClinica/OpenClinica/security/advisories/GHSA-5289-4jwp-xp9h"
     ],
+    "CVE-2019-12402": [
+        "NA"
+    ],
+    "CVE-2020-36182": [
+        "NA"
+    ],
+    "CVE-2020-25647": [
+        "NA"
+    ],
+    "CVE-2020-27749": [
+        "NA"
+    ],
+    "CVE-2020-23922": [
+        "NA"
+    ],
+    "CVE-2021-25669": [
+        "NA"
+    ],
+    "CVE-2021-31879": [
+        "NA"
+    ],
+    "CVE-2018-1000007": [
+        "NA"
+    ],
+    "CVE-2020-18032": [
+        "NA"
+    ],
+    "CVE-2021-3501": [
+        "NA"
+    ],
+    "CVE-2020-29445": [
+        "NA"
+    ],
+    "CVE-2020-26145": [
+        "NA"
+    ],
+    "CVE-2020-28600": [
+        "NA"
+    ],
+    "CVE-2020-13630": [
+        "NA"
+    ],
+    "CVE-2020-13631": [
+        "NA"
+    ],
+    "CVE-2018-15756": [
+        "NA"
+    ],
+    "CVE-2018-20525": [
+        "NA"
+    ],
+    "CVE-2020-13871": [
+        "NA"
+    ],
+    "CVE-2020-6149": [
+        "NA"
+    ],
+    "CVE-2020-6147": [
+        "NA"
+    ],
+    "CVE-2020-6155": [
+        "NA"
+    ],
+    "CVE-2020-6156": [
+        "NA"
+    ],
+    "CVE-2020-6148": [
+        "NA"
+    ],
+    "CVE-2020-6150": [
+        "NA"
+    ],
     "CVE-2022-22393": [
         "NA"
     ],
@@ -15341,6 +16461,18 @@
         "NA"
     ],
     "CVE-2022-22252": [
+        "NA"
+    ],
+    "CVE-2021-33013": [
+        "NA"
+    ],
+    "CVE-2021-33009": [
+        "NA"
+    ],
+    "CVE-2021-33005": [
+        "NA"
+    ],
+    "CVE-2021-27505": [
         "NA"
     ],
     "CVE-2022-22282": [
@@ -15364,6 +16496,9 @@
     "CVE-2022-25862": [
         "https://github.com/monsterkodi/sds/blob/master/js/set.js",
         "https://github.com/monsterkodi/sds/blob/master/js/set.js"
+    ],
+    "CVE-2020-7618": [
+        "NA"
     ],
     "CVE-2022-21190": [
         "https://gist.github.com/dellalibera/cebce20e51410acebff1f46afdc89808",
@@ -15392,6 +16527,60 @@
     ],
     "CVE-2022-27182": [
         "NA"
+    ],
+    "CVE-2021-32604": [
+        "NA"
+    ],
+    "CVE-2021-3483": [
+        "NA"
+    ],
+    "CVE-2021-32617": [
+        "https://github.com/Exiv2/exiv2/pull/1657",
+        "https://github.com/Exiv2/exiv2/security/advisories/GHSA-w8mv-g8qq-36mj",
+        "https://github.com/Exiv2/exiv2/pull/1657",
+        "https://github.com/Exiv2/exiv2/security/advisories/GHSA-w8mv-g8qq-36mj"
+    ],
+    "CVE-2021-31440": [
+        "NA"
+    ],
+    "CVE-2021-1531": [
+        "NA"
+    ],
+    "CVE-2020-25670": [
+        "NA"
+    ],
+    "CVE-2021-21797": [
+        "NA"
+    ],
+    "CVE-2020-35503": [
+        "NA"
+    ],
+    "CVE-2020-27661": [
+        "NA"
+    ],
+    "CVE-2021-31340": [
+        "NA"
+    ],
+    "CVE-2020-12359": [
+        "NA"
+    ],
+    "CVE-2020-8700": [
+        "NA"
+    ],
+    "CVE-2021-20094": [
+        "NA"
+    ],
+    "CVE-2021-27042": [
+        "NA"
+    ],
+    "CVE-2021-27043": [
+        "NA"
+    ],
+    "CVE-2021-24117": [
+        "https://github.com/UzL-ITS/util-lookup/blob/main/cve-vulnerability-publication.md",
+        "https://github.com/dingelish/rust-base64/commit/a554b7ae880553db6dde8a387101a093911d5b2a",
+        "https://github.com/UzL-ITS/util-lookup/blob/main/cve-vulnerability-publication.md",
+        "https://github.com/dingelish/rust-base64/commit/a554b7ae880553db6dde8a387101a093911d5b2a"
     ],
     "CVE-2022-29793": [
         "NA"
@@ -15434,7 +16623,16 @@
     "CVE-2022-22261": [
         "NA"
     ],
+    "CVE-2021-46789": [
+        "NA"
+    ],
+    "CVE-2021-46787": [
+        "NA"
+    ],
     "CVE-2022-22260": [
+        "NA"
+    ],
+    "CVE-2021-22275": [
         "NA"
     ],
     "CVE-2022-29794": [
@@ -15455,14 +16653,23 @@
     "CVE-2022-25591": [
         "NA"
     ],
+    "CVE-2021-46786": [
+        "NA"
+    ],
     "CVE-2022-1714": [
         "https://github.com/radareorg/radare2/commit/3ecdbf8e21186a9c5a4d3cfa3b1e9fd27045340e",
         "https://github.com/radareorg/radare2/commit/3ecdbf8e21186a9c5a4d3cfa3b1e9fd27045340e"
+    ],
+    "CVE-2021-46785": [
+        "NA"
     ],
     "CVE-2022-28829": [
         "NA"
     ],
     "CVE-2022-28822": [
+        "NA"
+    ],
+    "CVE-2021-46788": [
         "NA"
     ],
     "CVE-2022-26517": [
@@ -15480,7 +16687,53 @@
     "CVE-2022-26890": [
         "NA"
     ],
+    "CVE-2021-21916": [
+        "NA"
+    ],
+    "CVE-2021-21915": [
+        "NA"
+    ],
+    "CVE-2021-42969": [
+        "NA"
+    ],
+    "CVE-2021-42967": [
+        "https://github.com/201206030/novel-plus/issues/62",
+        "https://github.com/201206030/novel-plus/issues/62"
+    ],
+    "CVE-2020-14556": [
+        "NA"
+    ],
+    "CVE-2020-14579": [
+        "NA"
+    ],
+    "CVE-2020-14577": [
+        "NA"
+    ],
+    "CVE-2020-14581": [
+        "NA"
+    ],
+    "CVE-2020-14578": [
+        "NA"
+    ],
+    "CVE-2020-14593": [
+        "NA"
+    ],
+    "CVE-2020-14664": [
+        "NA"
+    ],
+    "CVE-2020-14621": [
+        "NA"
+    ],
+    "CVE-2020-14583": [
+        "NA"
+    ],
+    "CVE-2021-2163": [
+        "NA"
+    ],
     "CVE-2022-28859": [
+        "NA"
+    ],
+    "CVE-2020-10558": [
         "NA"
     ],
     "CVE-2022-30489": [
@@ -15494,6 +16747,9 @@
     "CVE-2022-29383": [
         "https://github.com/badboycxcc/Netgear-ssl-vpn-20211222",
         "https://github.com/badboycxcc/Netgear-ssl-vpn-20211222"
+    ],
+    "CVE-2020-22983": [
+        "NA"
     ],
     "CVE-2022-25762": [
         "NA"
@@ -15528,7 +16784,40 @@
         "https://github.com/H4niz/Vulnerability/blob/main/Tenda-TX9-V22.03.02.10-19042022-3.md",
         "https://github.com/H4niz/Vulnerability/blob/main/Tenda-TX9-V22.03.02.10-19042022-3.md"
     ],
+    "CVE-2021-27777": [
+        "NA"
+    ],
+    "CVE-2021-27773": [
+        "NA"
+    ],
+    "CVE-2021-27772": [
+        "NA"
+    ],
+    "CVE-2021-27771": [
+        "NA"
+    ],
+    "CVE-2021-27770": [
+        "NA"
+    ],
+    "CVE-2021-27769": [
+        "NA"
+    ],
+    "CVE-2021-27768": [
+        "NA"
+    ],
+    "CVE-2021-22827": [
+        "NA"
+    ],
+    "CVE-2021-22826": [
+        "NA"
+    ],
+    "CVE-2021-22822": [
+        "NA"
+    ],
     "CVE-2022-23742": [
+        "NA"
+    ],
+    "CVE-2020-0896": [
         "NA"
     ],
     "CVE-2022-23166": [
@@ -15555,11 +16844,43 @@
     "CVE-2022-22796": [
         "NA"
     ],
+    "CVE-2021-27500": [
+        "https://github.com/EIPStackGroup/OpENer",
+        "https://github.com/EIPStackGroup/OpENer"
+    ],
+    "CVE-2021-27482": [
+        "https://github.com/EIPStackGroup/OpENer",
+        "https://github.com/EIPStackGroup/OpENer"
+    ],
+    "CVE-2021-27498": [
+        "https://github.com/EIPStackGroup/OpENer",
+        "https://github.com/EIPStackGroup/OpENer"
+    ],
+    "CVE-2021-27478": [
+        "https://github.com/EIPStackGroup/OpENer",
+        "https://github.com/EIPStackGroup/OpENer"
+    ],
+    "CVE-2020-22987": [
+        "NA"
+    ],
+    "CVE-2020-22986": [
+        "NA"
+    ],
+    "CVE-2020-22985": [
+        "NA"
+    ],
+    "CVE-2020-22984": [
+        "NA"
+    ],
     "CVE-2022-0321": [
         "NA"
     ],
     "CVE-2022-27880": [
         "NA"
+    ],
+    "CVE-2021-45848": [
+        "https://github.com/nicotine-plus/nicotine-plus/issues/1777",
+        "https://github.com/nicotine-plus/nicotine-plus/issues/1777"
     ],
     "CVE-2022-27875": [
         "NA"
@@ -15582,6 +16903,9 @@
     "CVE-2022-29263": [
         "NA"
     ],
+    "CVE-2021-26361": [
+        "NA"
+    ],
     "CVE-2022-29369": [
         "https://github.com/nginx/njs/commit/222d6fdcf0c6485ec8e175f3a7b70d650c234b4e",
         "https://github.com/nginx/njs/issues/467",
@@ -15600,14 +16924,44 @@
     "CVE-2022-28818": [
         "NA"
     ],
+    "CVE-2021-26386": [
+        "NA"
+    ],
+    "CVE-2021-26368": [
+        "NA"
+    ],
+    "CVE-2021-26363": [
+        "NA"
+    ],
+    "CVE-2021-26317": [
+        "NA"
+    ],
+    "CVE-2021-22531": [
+        "NA"
+    ],
     "CVE-2022-29363": [
         "https://github.com/qinggan/phpok/issues/12",
         "https://github.com/qinggan/phpok/issues/12"
+    ],
+    "CVE-2021-26369": [
+        "NA"
+    ],
+    "CVE-2021-26366": [
+        "NA"
+    ],
+    "CVE-2021-26351": [
+        "NA"
     ],
     "CVE-2022-21427": [
         "NA"
     ],
     "CVE-2022-22666": [
+        "NA"
+    ],
+    "CVE-2021-20588": [
+        "NA"
+    ],
+    "CVE-2021-20587": [
         "NA"
     ],
     "CVE-2022-25492": [
@@ -15644,13 +16998,46 @@
     "CVE-2022-27172": [
         "NA"
     ],
+    "CVE-2021-33135": [
+        "NA"
+    ],
+    "CVE-2021-33130": [
+        "NA"
+    ],
+    "CVE-2021-33124": [
+        "NA"
+    ],
+    "CVE-2021-33108": [
+        "NA"
+    ],
+    "CVE-2021-33083": [
+        "NA"
+    ],
+    "CVE-2021-33077": [
+        "NA"
+    ],
     "CVE-2022-26510": [
+        "NA"
+    ],
+    "CVE-2021-33069": [
+        "NA"
+    ],
+    "CVE-2021-33078": [
+        "NA"
+    ],
+    "CVE-2021-0155": [
+        "NA"
+    ],
+    "CVE-2021-0189": [
         "NA"
     ],
     "CVE-2022-26042": [
         "NA"
     ],
     "CVE-2022-26020": [
+        "NA"
+    ],
+    "CVE-2021-0153": [
         "NA"
     ],
     "CVE-2022-26002": [
@@ -15660,6 +17047,60 @@
         "NA"
     ],
     "CVE-2022-21136": [
+        "NA"
+    ],
+    "CVE-2021-40399": [
+        "NA"
+    ],
+    "CVE-2021-33117": [
+        "NA"
+    ],
+    "CVE-2021-33080": [
+        "NA"
+    ],
+    "CVE-2021-33075": [
+        "NA"
+    ],
+    "CVE-2021-26258": [
+        "NA"
+    ],
+    "CVE-2021-0193": [
+        "NA"
+    ],
+    "CVE-2020-6115": [
+        "NA"
+    ],
+    "CVE-2020-6105": [
+        "NA"
+    ],
+    "CVE-2020-6116": [
+        "NA"
+    ],
+    "CVE-2020-6106": [
+        "NA"
+    ],
+    "CVE-2020-6111": [
+        "NA"
+    ],
+    "CVE-2020-28636": [
+        "NA"
+    ],
+    "CVE-2020-6096": [
+        "NA"
+    ],
+    "CVE-2020-5245": [
+        "NA"
+    ],
+    "CVE-2020-16135": [
+        "NA"
+    ],
+    "CVE-2020-13935": [
+        "NA"
+    ],
+    "CVE-2020-15719": [
+        "NA"
+    ],
+    "CVE-2020-8172": [
         "NA"
     ],
     "CVE-2022-28714": [
@@ -15688,6 +17129,12 @@
     "CVE-2022-28872": [
         "NA"
     ],
+    "CVE-2021-42863": [
+        "https://github.com/jerryscript-project/jerryscript/issues/4793",
+        "https://github.com/jerryscript-project/jerryscript/pull/4794",
+        "https://github.com/jerryscript-project/jerryscript/issues/4793",
+        "https://github.com/jerryscript-project/jerryscript/pull/4794"
+    ],
     "CVE-2022-1674": [
         "https://github.com/vim/vim/commit/a59f2dfd0cf9ee1a584d3de5b7c2d47648e79060",
         "https://github.com/vim/vim/commit/a59f2dfd0cf9ee1a584d3de5b7c2d47648e79060"
@@ -15695,6 +17142,9 @@
     "CVE-2022-1650": [
         "https://github.com/eventsource/eventsource/commit/10ee0c4881a6ba2fe65ec18ed195ac35889583c4",
         "https://github.com/eventsource/eventsource/commit/10ee0c4881a6ba2fe65ec18ed195ac35889583c4"
+    ],
+    "CVE-2021-34589": [
+        "NA"
     ],
     "CVE-2022-29885": [
         "NA"
@@ -15737,6 +17187,12 @@
         "https://github.com/litespeedtech/lsquic/commit/a74702c630e108125e71898398737baec8f02238#diff-73a138506faffe5f1efa8586346ab573c88e9dd2097774ecca5949a718a57cae",
         "https://github.com/litespeedtech/lsquic/releases/tag/v3.1.0"
     ],
+    "CVE-2021-4212": [
+        "NA"
+    ],
+    "CVE-2019-13720": [
+        "NA"
+    ],
     "CVE-2022-30557": [
         "NA"
     ],
@@ -15753,6 +17209,14 @@
     "CVE-2022-28080": [
         "https://github.com/erengozaydin/Royal-Event-Management-System-todate-SQL-Injection-Authenticated",
         "https://github.com/erengozaydin/Royal-Event-Management-System-todate-SQL-Injection-Authenticated"
+    ],
+    "CVE-2018-15501": [
+        "https://github.com/libgit2/libgit2/commit/1f9a8510e1d2f20ed7334eeeddb92c4dd8e7c649",
+        "https://github.com/libgit2/libgit2/releases/tag/v0.26.6",
+        "https://github.com/libgit2/libgit2/releases/tag/v0.27.4",
+        "https://github.com/libgit2/libgit2/commit/1f9a8510e1d2f20ed7334eeeddb92c4dd8e7c649",
+        "https://github.com/libgit2/libgit2/releases/tag/v0.26.6",
+        "https://github.com/libgit2/libgit2/releases/tag/v0.27.4"
     ],
     "CVE-2022-27790": [
         "NA"
@@ -15799,6 +17263,51 @@
     "CVE-2022-24102": [
         "NA"
     ],
+    "CVE-2021-34085": [
+        "NA"
+    ],
+    "CVE-2017-9872": [
+        "NA"
+    ],
+    "CVE-2017-14409": [
+        "NA"
+    ],
+    "CVE-2018-10778": [
+        "NA"
+    ],
+    "CVE-2021-33315": [
+        "NA"
+    ],
+    "CVE-2021-31330": [
+        "NA"
+    ],
+    "CVE-2021-28290": [
+        "https://github.com/skoruba/IdentityServer4.Admin/issues/813",
+        "https://github.com/skoruba/IdentityServer4.Admin/issues/813"
+    ],
+    "CVE-2021-36613": [
+        "NA"
+    ],
+    "CVE-2021-33317": [
+        "NA"
+    ],
+    "CVE-2021-42646": [
+        "https://github.com/wso2/carbon-identity-framework/pull/3472",
+        "https://github.com/wso2/carbon-identity-framework/pull/3472"
+    ],
+    "CVE-2021-33316": [
+        "NA"
+    ],
+    "CVE-2021-36614": [
+        "NA"
+    ],
+    "CVE-2021-42648": [
+        "https://github.com/cdr/code-server/issues/4355",
+        "https://github.com/cdr/code-server/issues/4355"
+    ],
+    "CVE-2021-4211": [
+        "NA"
+    ],
     "CVE-2022-30063": [
         "NA"
     ],
@@ -15814,10 +17323,31 @@
     "CVE-2022-30448": [
         "NA"
     ],
+    "CVE-2021-26348": [
+        "NA"
+    ],
+    "CVE-2021-26339": [
+        "NA"
+    ],
     "CVE-2022-29616": [
         "NA"
     ],
     "CVE-2022-22320": [
+        "NA"
+    ],
+    "CVE-2021-3611": [
+        "NA"
+    ],
+    "CVE-2021-39059": [
+        "NA"
+    ],
+    "CVE-2021-43066": [
+        "NA"
+    ],
+    "CVE-2021-26349": [
+        "NA"
+    ],
+    "CVE-2021-26342": [
         "NA"
     ],
     "CVE-2022-22975": [
@@ -15825,6 +17355,9 @@
         "https://github.com/vmware-tanzu/pinniped/security/advisories/GHSA-hvrf-5hhv-4348"
     ],
     "CVE-2022-23137": [
+        "NA"
+    ],
+    "CVE-2021-38969": [
         "NA"
     ],
     "CVE-2022-0027": [
@@ -15839,7 +17372,37 @@
     "CVE-2022-0024": [
         "NA"
     ],
+    "CVE-2021-46744": [
+        "NA"
+    ],
+    "CVE-2021-30361": [
+        "NA"
+    ],
+    "CVE-2021-26400": [
+        "NA"
+    ],
+    "CVE-2021-26376": [
+        "NA"
+    ],
+    "CVE-2021-26375": [
+        "NA"
+    ],
+    "CVE-2021-26373": [
+        "NA"
+    ],
+    "CVE-2021-26350": [
+        "NA"
+    ],
     "CVE-2022-23743": [
+        "NA"
+    ],
+    "CVE-2021-34602": [
+        "NA"
+    ],
+    "CVE-2021-34591": [
+        "NA"
+    ],
+    "CVE-2021-34592": [
         "NA"
     ],
     "CVE-2022-29610": [
@@ -15888,6 +17451,24 @@
         "NA"
     ],
     "CVE-2022-1124": [
+        "NA"
+    ],
+    "CVE-2021-44167": [
+        "NA"
+    ],
+    "CVE-2021-43081": [
+        "NA"
+    ],
+    "CVE-2021-34606": [
+        "NA"
+    ],
+    "CVE-2021-34605": [
+        "NA"
+    ],
+    "CVE-2021-42651": [
+        "NA"
+    ],
+    "CVE-2021-37851": [
         "NA"
     ],
     "CVE-2022-30278": [
@@ -15940,6 +17521,9 @@
     "CVE-2022-29655": [
         "NA"
     ],
+    "CVE-2020-19228": [
+        "NA"
+    ],
     "CVE-2022-29976": [
         "https://github.com/haxpunk1337/MDaemon-/blob/main/MDaemon%20XSS%20at%20BCC%20endpoint",
         "https://github.com/haxpunk1337/MDaemon-/blob/main/MDaemon%20XSS%20at%20BCC%20endpoint"
@@ -15964,6 +17548,13 @@
     ],
     "CVE-2022-26116": [
         "NA"
+    ],
+    "CVE-2014-3620": [
+        "NA"
+    ],
+    "CVE-2021-42165": [
+        "https://github.com/leoservalli/Privilege-escalation-MitraStar/blob/main/README.md",
+        "https://github.com/leoservalli/Privilege-escalation-MitraStar/blob/main/README.md"
     ],
     "CVE-2022-26930": [
         "NA"
@@ -16112,6 +17703,9 @@
     "CVE-2022-0866": [
         "NA"
     ],
+    "CVE-2021-39738": [
+        "NA"
+    ],
     "CVE-2022-28986": [
         "https://github.com/FlaviuPopescu/CVE-2022-28986",
         "https://github.com/FlaviuPopescu/CVE-2022-28986"
@@ -16125,7 +17719,35 @@
     "CVE-2022-0947": [
         "NA"
     ],
+    "CVE-2021-46771": [
+        "NA"
+    ],
+    "CVE-2021-43010": [
+        "https://github.com/crow821/crowsec/tree/master/bypass_safedog1025",
+        "https://github.com/crow821/crowsec/tree/master/bypass_safedog1025"
+    ],
+    "CVE-2021-26408": [
+        "NA"
+    ],
+    "CVE-2021-26390": [
+        "NA"
+    ],
+    "CVE-2021-26353": [
+        "NA"
+    ],
+    "CVE-2021-26352": [
+        "NA"
+    ],
+    "CVE-2021-26332": [
+        "NA"
+    ],
+    "CVE-2021-26324": [
+        "NA"
+    ],
     "CVE-2022-22454": [
+        "NA"
+    ],
+    "CVE-2021-39024": [
         "NA"
     ],
     "CVE-2022-25090": [
@@ -16172,10 +17794,31 @@
         "https://github.com/GANGE666",
         "https://github.com/GANGE666"
     ],
+    "CVE-2021-30129": [
+        "NA"
+    ],
     "CVE-2022-29556": [
         "NA"
     ],
+    "CVE-2019-1600": [
+        "NA"
+    ],
     "CVE-2022-25364": [
+        "NA"
+    ],
+    "CVE-2021-20289": [
+        "NA"
+    ],
+    "CVE-2020-10693": [
+        "NA"
+    ],
+    "CVE-2020-13543": [
+        "NA"
+    ],
+    "CVE-2021-22134": [
+        "NA"
+    ],
+    "CVE-2021-45117": [
         "NA"
     ],
     "CVE-2022-29591": [
@@ -16183,6 +17826,9 @@
         "https://github.com/H4niz/Vulnerability/blob/main/Tenda-TX9-V22.03.02.10-19042022"
     ],
     "CVE-2022-28110": [
+        "NA"
+    ],
+    "CVE-2021-43094": [
         "NA"
     ],
     "CVE-2022-22835": [
@@ -16200,10 +17846,62 @@
     "CVE-2022-24039": [
         "NA"
     ],
+    "CVE-2021-42581": [
+        "https://github.com/ramda/ramda/pull/3192",
+        "https://github.com/ramda/ramda/pull/3192"
+    ],
+    "CVE-2021-41545": [
+        "NA"
+    ],
+    "CVE-2021-4210": [
+        "NA"
+    ],
+    "CVE-2014-2409": [
+        "NA"
+    ],
+    "CVE-2014-0460": [
+        "NA"
+    ],
+    "CVE-2014-0449": [
+        "NA"
+    ],
+    "CVE-2014-2403": [
+        "NA"
+    ],
+    "CVE-2014-2401": [
+        "NA"
+    ],
+    "CVE-2014-0463": [
+        "NA"
+    ],
+    "CVE-2014-0464": [
+        "NA"
+    ],
+    "CVE-2014-0459": [
+        "NA"
+    ],
+    "CVE-2014-0453": [
+        "NA"
+    ],
+    "CVE-2014-2413": [
+        "NA"
+    ],
+    "CVE-2014-2420": [
+        "NA"
+    ],
+    "CVE-2014-2398": [
+        "NA"
+    ],
     "CVE-2022-23705": [
         "NA"
     ],
     "CVE-2022-23704": [
+        "NA"
+    ],
+    "CVE-2021-43712": [
+        "NA"
+    ],
+    "CVE-2020-7064": [
         "NA"
     ],
     "CVE-2022-30524": [
@@ -16238,11 +17936,80 @@
         "https://github.com/robyfofo/PhpSimplyGest",
         "https://github.com/robyfofo/PhpSimplyGest"
     ],
+    "CVE-2014-0429": [
+        "NA"
+    ],
+    "CVE-2014-0456": [
+        "NA"
+    ],
+    "CVE-2014-2421": [
+        "NA"
+    ],
     "CVE-2022-30335": [
         "https://gist.github.com/aliceicl/b2f25f3a0a3ba9973e4977f922d04008",
         "https://gist.github.com/aliceicl/b2f25f3a0a3ba9973e4977f922d04008"
     ],
     "CVE-2022-29868": [
+        "NA"
+    ],
+    "CVE-2014-0457": [
+        "NA"
+    ],
+    "CVE-2014-2410": [
+        "NA"
+    ],
+    "CVE-2014-2397": [
+        "NA"
+    ],
+    "CVE-2014-0432": [
+        "NA"
+    ],
+    "CVE-2014-0455": [
+        "NA"
+    ],
+    "CVE-2014-2402": [
+        "NA"
+    ],
+    "CVE-2014-0461": [
+        "NA"
+    ],
+    "CVE-2014-0448": [
+        "NA"
+    ],
+    "CVE-2014-2428": [
+        "NA"
+    ],
+    "CVE-2014-2412": [
+        "NA"
+    ],
+    "CVE-2014-0451": [
+        "NA"
+    ],
+    "CVE-2014-0458": [
+        "NA"
+    ],
+    "CVE-2014-0452": [
+        "NA"
+    ],
+    "CVE-2014-2423": [
+        "NA"
+    ],
+    "CVE-2014-2414": [
+        "NA"
+    ],
+    "CVE-2014-0446": [
+        "NA"
+    ],
+    "CVE-2014-0454": [
+        "NA"
+    ],
+    "CVE-2014-2422": [
+        "NA"
+    ],
+    "CVE-2014-2427": [
+        "NA"
+    ],
+    "CVE-2020-7248": [
         "NA"
     ],
     "CVE-2022-28162": [
@@ -16296,9 +18063,19 @@
     "CVE-2022-0424": [
         "NA"
     ],
+    "CVE-2021-20479": [
+        "NA"
+    ],
+    "CVE-2019-25060": [
+        "https://github.com/wp-graphql/wp-graphql/pull/900",
+        "https://github.com/wp-graphql/wp-graphql/pull/900"
+    ],
     "CVE-2022-23332": [
         "https://github.com/kyl3song/CVE/tree/main/CVE-2022-23332",
         "https://github.com/kyl3song/CVE/tree/main/CVE-2022-23332"
+    ],
+    "CVE-2021-3898": [
+        "NA"
     ],
     "CVE-2022-1631": [
         "https://github.com/microweber/microweber/commit/c162dfffb9bfd264d232aaaf5bb3daee16a3cb38",
@@ -16308,7 +18085,25 @@
         "https://github.com/pyscript/pyscript/commits/main",
         "https://github.com/pyscript/pyscript/commits/main"
     ],
+    "CVE-2021-41945": [
+        "https://gist.github.com/lebr0nli/4edb76bbd3b5ff993cf44f2fbce5e571",
+        "https://github.com/encode/httpx",
+        "https://github.com/encode/httpx/discussions/1831",
+        "https://github.com/encode/httpx/issues/2184",
+        "https://github.com/encode/httpx/releases/tag/0.23.0",
+        "https://gist.github.com/lebr0nli/4edb76bbd3b5ff993cf44f2fbce5e571",
+        "https://github.com/encode/httpx",
+        "https://github.com/encode/httpx/discussions/1831",
+        "https://github.com/encode/httpx/issues/2184",
+        "https://github.com/encode/httpx/releases/tag/0.23.0"
+    ],
     "CVE-2022-22834": [
+        "NA"
+    ],
+    "CVE-2021-3849": [
+        "NA"
+    ],
+    "CVE-2021-3897": [
         "NA"
     ],
     "CVE-2022-23066": [
@@ -16323,6 +18118,15 @@
         "https://github.com/ImageMagick/ImageMagick/issues/4988",
         "https://github.com/ImageMagick/ImageMagick6/commit/e6ea5876e0228165ee3abc6e959aa174cee06680"
     ],
+    "CVE-2021-33034": [
+        "NA"
+    ],
+    "CVE-2020-7063": [
+        "NA"
+    ],
+    "CVE-2020-7066": [
+        "NA"
+    ],
     "CVE-2022-28470": [
         "https://github.com/joajfreitas/marcador/issues/5",
         "https://github.com/joajfreitas/marcador/issues/5"
@@ -16334,6 +18138,10 @@
     "CVE-2022-1620": [
         "https://github.com/vim/vim/commit/8e4b76da1d7e987d43ca960dfbc372d1c617466f",
         "https://github.com/vim/vim/commit/8e4b76da1d7e987d43ca960dfbc372d1c617466f"
+    ],
+    "CVE-2018-25033": [
+        "https://github.com/admesh/admesh/issues/28",
+        "https://github.com/admesh/admesh/issues/28"
     ],
     "CVE-2022-30334": [
         "https://github.com/brave/brave-browser/issues/18071",
@@ -16371,11 +18179,44 @@
         "https://github.com/charmbracelet/charm/commit/3c90668f955c7ce5ef721e4fc9faee7053232fd3",
         "https://github.com/charmbracelet/charm/security/advisories/GHSA-4wpp-w5r4-7v5v"
     ],
+    "CVE-2021-3722": [
+        "NA"
+    ],
+    "CVE-2021-3971": [
+        "NA"
+    ],
+    "CVE-2021-26676": [
+        "NA"
+    ],
+    "CVE-2021-26937": [
+        "NA"
+    ],
+    "CVE-2021-27229": [
+        "https://github.com/mumble-voip/mumble/commit/e59ee87abe249f345908c7d568f6879d16bfd648",
+        "https://github.com/mumble-voip/mumble/compare/1.3.3...1.3.4",
+        "https://github.com/mumble-voip/mumble/pull/4733",
+        "https://github.com/mumble-voip/mumble/commit/e59ee87abe249f345908c7d568f6879d16bfd648",
+        "https://github.com/mumble-voip/mumble/compare/1.3.3...1.3.4",
+        "https://github.com/mumble-voip/mumble/pull/4733"
+    ],
     "CVE-2022-25324": [
         "https://github.com/justmoon/node-bignum/blob/ef2e02533e598d6df8421000033c4753cde89ee2/index.js%23L111",
         "https://github.com/justmoon/node-bignum/blob/ef2e02533e598d6df8421000033c4753cde89ee2/index.js%23L111"
     ],
+    "CVE-2021-23792": [
+        "https://github.com/haraldk/TwelveMonkeys/commit/da4efe98bf09e1cce91b7633cb251958a200fc80",
+        "https://github.com/haraldk/TwelveMonkeys/commit/da4efe98bf09e1cce91b7633cb251958a200fc80"
+    ],
+    "CVE-2021-23592": [
+        "https://github.com/top-think/framework/commit/d3b5aeae94bc71bae97977d05cd12c3e0550905c",
+        "https://github.com/top-think/framework/releases/tag/v6.0.12",
+        "https://github.com/top-think/framework/commit/d3b5aeae94bc71bae97977d05cd12c3e0550905c",
+        "https://github.com/top-think/framework/releases/tag/v6.0.12"
+    ],
     "CVE-2022-24105": [
+        "NA"
+    ],
+    "CVE-2021-27751": [
         "NA"
     ],
     "CVE-2022-28271": [
@@ -16388,6 +18229,12 @@
         "NA"
     ],
     "CVE-2022-23205": [
+        "NA"
+    ],
+    "CVE-2021-27764": [
+        "NA"
+    ],
+    "CVE-2019-12254": [
         "NA"
     ],
     "CVE-2022-29423": [
@@ -16442,6 +18289,37 @@
     "CVE-2022-29584": [
         "NA"
     ],
+    "CVE-2021-27767": [
+        "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2022/MNDT-2022-0025/MNDT-2022-0025.md",
+        "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2022/MNDT-2022-0025/MNDT-2022-0025.md"
+    ],
+    "CVE-2021-41526": [
+        "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/MNDT-2021-0011/MNDT-2021-0011.md",
+        "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/MNDT-2021-0011/MNDT-2021-0011.md"
+    ],
+    "CVE-2021-27765": [
+        "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2022/MNDT-2022-0023/MNDT-2022-0023.md",
+        "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2022/MNDT-2022-0023/MNDT-2022-0023.md"
+    ],
+    "CVE-2021-27762": [
+        "NA"
+    ],
+    "CVE-2021-27759": [
+        "NA"
+    ],
+    "CVE-2021-27766": [
+        "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2022/MNDT-2022-0024/MNDT-2022-0024.md",
+        "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2022/MNDT-2022-0024/MNDT-2022-0024.md"
+    ],
+    "CVE-2021-27761": [
+        "NA"
+    ],
+    "CVE-2021-27760": [
+        "NA"
+    ],
+    "CVE-2021-27758": [
+        "NA"
+    ],
     "CVE-2022-24873": [
         "https://github.com/shopware/shopware/security/advisories/GHSA-4g29-fccr-p59w",
         "https://github.com/shopware/shopware/security/advisories/GHSA-4g29-fccr-p59w"
@@ -16456,6 +18334,12 @@
         "NA"
     ],
     "CVE-2022-21934": [
+        "NA"
+    ],
+    "CVE-2021-39023": [
+        "NA"
+    ],
+    "CVE-2021-39027": [
         "NA"
     ],
     "CVE-2022-28102": [
@@ -16499,6 +18383,29 @@
         "https://github.com/keylime/keylime/commit/bd5de712acdd77860e7dc58969181e16c7a8dc5d",
         "https://github.com/keylime/keylime/security/advisories/GHSA-jf66-3q76-h5p5%2C"
     ],
+    "CVE-2021-42743": [
+        "NA"
+    ],
+    "CVE-2021-36912": [
+        "NA"
+    ],
+    "CVE-2021-33845": [
+        "NA"
+    ],
+    "CVE-2021-31559": [
+        "NA"
+    ],
+    "CVE-2021-26253": [
+        "NA"
+    ],
+    "CVE-2017-12652": [
+        "https://github.com/glennrp/libpng/blob/df7e9dae0c4aac63d55361e35709c864fa1b8363/ANNOUNCE",
+        "https://github.com/pnggroup/libpng/commit/347538efbdc21b8df684ebd92d37400b3ce85d55",
+        "https://github.com/glennrp/libpng/blob/df7e9dae0c4aac63d55361e35709c864fa1b8363/ANNOUNCE"
+    ],
+    "CVE-2019-5188": [
+        "NA"
+    ],
     "CVE-2022-28973": [
         "https://github.com/d1tto/IoT-vuln/blob/main/Tenda/AX1806/fromAdvSetMacMtuWan/readme.md",
         "https://github.com/d1tto/IoT-vuln/blob/main/Tenda/AX1806/fromAdvSetMacMtuWan/readme.md"
@@ -16519,6 +18426,9 @@
         "https://github.com/d1tto/IoT-vuln/tree/main/Tenda/AX1806/fromSetWifiGusetBasic",
         "https://github.com/d1tto/IoT-vuln/tree/main/Tenda/AX1806/fromSetWifiGusetBasic"
     ],
+    "CVE-2020-19213": [
+        "NA"
+    ],
     "CVE-2022-28005": [
         "NA"
     ],
@@ -16528,6 +18438,12 @@
         "https://github.com/netty/netty/security/advisories/GHSA-5mcr-gq6c-3hq2",
         "https://github.com/netty/netty/commit/185f8b2756a36aaa4f973f1a2a025e7d981823f1",
         "https://github.com/netty/netty/security/advisories/GHSA-269q-hmxg-m83q",
+        "https://github.com/netty/netty/security/advisories/GHSA-5mcr-gq6c-3hq2"
+    ],
+    "CVE-2021-21290": [
+        "https://github.com/netty/netty/commit/c735357bf29d07856ad171c6611a2e1a0e0000ec",
+        "https://github.com/netty/netty/security/advisories/GHSA-5mcr-gq6c-3hq2",
+        "https://github.com/netty/netty/commit/c735357bf29d07856ad171c6611a2e1a0e0000ec",
         "https://github.com/netty/netty/security/advisories/GHSA-5mcr-gq6c-3hq2"
     ],
     "CVE-2022-24792": [
@@ -16549,6 +18465,25 @@
     "CVE-2022-27375": [
         "https://github.com/tianhui999/myCVE/blob/main/AX12/AX12-2.md",
         "https://github.com/tianhui999/myCVE/blob/main/AX12/AX12-2.md"
+    ],
+    "CVE-2018-12249": [
+        "https://github.com/mruby/mruby/commit/faa4eaf6803bd11669bc324b4c34e7162286bfa3",
+        "https://github.com/mruby/mruby/issues/4037",
+        "https://github.com/mruby/mruby/commit/faa4eaf6803bd11669bc324b4c34e7162286bfa3",
+        "https://github.com/mruby/mruby/issues/4037"
+    ],
+    "CVE-2020-15866": [
+        "NA"
+    ],
+    "CVE-2018-14337": [
+        "https://github.com/mruby/mruby/issues/4062",
+        "https://github.com/mruby/mruby/issues/4062"
+    ],
+    "CVE-2017-9527": [
+        "https://github.com/mruby/mruby/commit/5c114c91d4ff31859fcd84cf8bf349b737b90d99",
+        "https://github.com/mruby/mruby/issues/3486",
+        "https://github.com/mruby/mruby/commit/5c114c91d4ff31859fcd84cf8bf349b737b90d99",
+        "https://github.com/mruby/mruby/issues/3486"
     ],
     "CVE-2022-30295": [
         "NA"
@@ -16608,6 +18543,14 @@
         "https://github.com/fluxcd/flux2/security/advisories/GHSA-j77r-2fxf-5jrw",
         "https://github.com/fluxcd/flux2/security/advisories/GHSA-j77r-2fxf-5jrw"
     ],
+    "CVE-2021-25746": [
+        "https://github.com/kubernetes/ingress-nginx/issues/8503",
+        "https://github.com/kubernetes/ingress-nginx/issues/8503"
+    ],
+    "CVE-2021-25745": [
+        "https://github.com/kubernetes/ingress-nginx/issues/8502",
+        "https://github.com/kubernetes/ingress-nginx/issues/8502"
+    ],
     "CVE-2022-24817": [
         "https://github.com/fluxcd/flux2/security/advisories/GHSA-vvmq-fwmg-2gjc",
         "https://github.com/fluxcd/flux2/security/advisories/GHSA-vvmq-fwmg-2gjc"
@@ -16652,6 +18595,12 @@
         "NA"
     ],
     "CVE-2022-22323": [
+        "NA"
+    ],
+    "CVE-2021-25268": [
+        "NA"
+    ],
+    "CVE-2021-25267": [
         "NA"
     ],
     "CVE-2022-29418": [
@@ -16802,6 +18751,9 @@
     "CVE-2025-5319": [
         "NA"
     ],
+    "CVE-2021-26828": [
+        "NA"
+    ],
     "CVE-2025-48881": [
         "https://github.com/valtimo-platform/valtimo-backend-libraries/commit/6ab04b30d3dab816bfea32d40ba50e5dd4517272",
         "https://github.com/valtimo-platform/valtimo-backend-libraries/security/advisories/GHSA-965r-9cg9-g42p"
@@ -16883,6 +18835,9 @@
         "https://github.com/freescout-help-desk/freescout/commit/f7548a7076a0b6e109001069d6be223fbd96c61e",
         "https://github.com/freescout-help-desk/freescout/security/advisories/GHSA-jmpv-8q3h-2m8v"
     ],
+    "CVE-2021-22911": [
+        "NA"
+    ],
     "CVE-2025-48047": [
         "NA"
     ],
@@ -16908,6 +18863,15 @@
         "https://github.com/zcaceres/markdownify-mcp/commit/3a6b202d088ef7acb8be84bc09515f41a2b1a9df"
     ],
     "CVE-2025-3755": [
+        "NA"
+    ],
+    "CVE-2018-8097": [
+        "https://github.com/pyeve/eve/commit/f8f7019ffdf9b4e05faf95e1f04e204aa4c91f98",
+        "https://github.com/pyeve/eve/issues/1101",
+        "https://github.com/pyeve/eve/commit/f8f7019ffdf9b4e05faf95e1f04e204aa4c91f98",
+        "https://github.com/pyeve/eve/issues/1101"
+    ],
+    "CVE-2017-9248": [
         "NA"
     ],
     "CVE-2025-2539": [
@@ -17110,12 +19074,18 @@
         "https://github.com/roundcube/roundcubemail/releases/tag/1.5.8",
         "https://github.com/roundcube/roundcubemail/releases/tag/1.6.8"
     ],
+    "CVE-2020-11097": [
+        "NA"
+    ],
     "CVE-2025-5172": [
         "https://github.com/yago3008/cves"
     ],
     "CVE-2025-5156": [
         "https://github.com/CH13hh/tmp_store_cc/blob/main/H3C%20GB5400AX/6.md",
         "https://github.com/CH13hh/tmp_store_cc/blob/main/H3C%20GB5400AX/6.md"
+    ],
+    "CVE-2020-13398": [
+        "NA"
     ],
     "CVE-2024-42009": [
         "https://github.com/roundcube/roundcubemail/releases",
@@ -17148,6 +19118,16 @@
     ],
     "CVE-2025-4336": [
         "https://github.com/d0n601/CVE-2025-4336"
+    ],
+    "CVE-2019-13288": [
+        "https://github.com/PanguL4b/pocs/tree/master/xpdf/stack-overflow_dos_Parser__getObj",
+        "https://github.com/PanguL4b/pocs/tree/master/xpdf/stack-overflow_dos_Parser__getObj"
+    ],
+    "CVE-2019-25137": [
+        "https://github.com/Ickarah/CVE-2019-25137-Version-Research",
+        "https://github.com/noraj/Umbraco-RCE",
+        "https://github.com/Ickarah/CVE-2019-25137-Version-Research",
+        "https://github.com/noraj/Umbraco-RCE"
     ],
     "CVE-2025-4611": [
         "https://github.com/elightup/slim-seo/commit/b475dceff3a6bd94335d5a79eb12cdd92e2c8350"
@@ -17214,6 +19194,12 @@
     "CVE-2025-5024": [
         "NA"
     ],
+    "CVE-2018-6574": [
+        "https://github.com/KINGSABRI/CVE-in-Ruby/tree/master/CVE-2018-6574",
+        "https://github.com/golang/go/issues/23672",
+        "https://github.com/KINGSABRI/CVE-in-Ruby/tree/master/CVE-2018-6574",
+        "https://github.com/golang/go/issues/23672"
+    ],
     "CVE-2025-5078": [
         "https://github.com/GeniusWang23/CVE/issues/2",
         "https://github.com/GeniusWang23/CVE/issues/2"
@@ -17253,6 +19239,12 @@
         "NA"
     ],
     "CVE-2025-3836": [
+        "NA"
+    ],
+    "CVE-2021-44224": [
+        "NA"
+    ],
+    "CVE-2021-34527": [
         "NA"
     ],
     "CVE-2022-31813": [
@@ -17329,6 +19321,12 @@
         "https://github.com/at0de/my_vulns/blob/main/Netgear/DGND3700v2/backdoor.md"
     ],
     "CVE-2025-30193": [
+        "NA"
+    ],
+    "CVE-2021-38003": [
+        "NA"
+    ],
+    "CVE-2019-9978": [
         "NA"
     ],
     "CVE-2025-4916": [
@@ -17545,6 +19543,12 @@
     "CVE-2024-3661": [
         "NA"
     ],
+    "CVE-2017-7184": [
+        "https://github.com/torvalds/linux/commit/677e806da4d916052585301785d847c3b3e6186a",
+        "https://github.com/torvalds/linux/commit/f843ee6dd019bcece3e74e76ad9df0155655d0df",
+        "https://github.com/torvalds/linux/commit/677e806da4d916052585301785d847c3b3e6186a",
+        "https://github.com/torvalds/linux/commit/f843ee6dd019bcece3e74e76ad9df0155655d0df"
+    ],
     "CVE-2025-4822": [
         "NA"
     ],
@@ -17627,6 +19631,12 @@
         "NA"
     ],
     "CVE-2025-4190": [
+        "NA"
+    ],
+    "CVE-2020-999999": [
+        "NA"
+    ],
+    "CVE-2020-999998": [
         "NA"
     ],
     "CVE-2025-31258": [
@@ -17837,6 +19847,9 @@
     "CVE-2025-46737": [
         "NA"
     ],
+    "CVE-2017-8917": [
+        "NA"
+    ],
     "CVE-2025-1533": [
         "NA"
     ],
@@ -17850,6 +19863,9 @@
         "NA"
     ],
     "CVE-2025-4555": [
+        "NA"
+    ],
+    "CVE-2020-24913": [
         "NA"
     ],
     "CVE-2025-4554": [
@@ -17881,6 +19897,9 @@
         "NA"
     ],
     "CVE-2024-7400": [
+        "NA"
+    ],
+    "CVE-2017-11774": [
         "NA"
     ],
     "CVE-2024-6409": [
